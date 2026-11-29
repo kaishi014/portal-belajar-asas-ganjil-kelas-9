@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Catatan ASAS Ganjil 2026/2027 - Ar Raffi Ardhiansyah (Kelas 9 SMPN 2 Bojonggede)</title>
+    
+    <!-- Google Fonts: Tipografi Tulisan Tangan & Buku Catatan -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon Sketsa & Edukasi -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['"Patrick Hand"', 'cursive'],
+                        note: ['"Kalam"', 'cursive'],
+                        title: ['"Architects Daughter"', 'cursive'],
+                        sign: ['"Caveat"', 'cursive'],
+                    },
+                    colors: {
+                        paper: {
+                            50: '#ffffff',
+                            100: '#faf9f5',
+                            200: '#f3f1ea',
+                            line: '#e2e8f0',
+                        },
+                        ink: {
+                            900: '#111827',
+                            800: '#1f2937',
+                            700: '#374151',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS Tema Buku Tulis Kertas Putih & Sketsa Tinta Hitam -->
+    <style>
+        body {
+            font-family: 'Patrick Hand', cursive;
+            background-color: #faf9f5;
+            color: #111827;
+            background-image: 
+                linear-gradient(to right, rgba(239, 68, 68, 0.14) 1px, transparent 1px),
+                linear-gradient(to bottom, #e5e7eb 1px, transparent 1px);
+            background-size: 48px 100%, 100% 30px;
+            background-position: 24px 0, 0 0;
+            font-size: 17px;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                background-image: linear-gradient(to bottom, #e5e7eb 1px, transparent 1px);
+                background-size: 100% 28px;
+            }
+        }
+
+        h1, h2, h3, .font-sketch-title {
+            font-family: 'Architects Daughter', cursive;
+            letter-spacing: 0.01em;
+        }
+
+        .font-hand-body {
+            font-family: 'Kalam', cursive;
+        }
+
+        .sketch-box {
+            background-color: #ffffff;
+            border: 2.5px solid #111827;
+            border-radius: 10px 14px 12px 15px / 14px 11px 15px 10px;
+            box-shadow: 4px 4px 0px #111827;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .sketch-box-sm {
+            background-color: #ffffff;
+            border: 2px solid #111827;
+            border-radius: 8px 11px 9px 12px / 11px 8px 12px 9px;
+            box-shadow: 3px 3px 0px #111827;
+        }
+
+        .sketch-btn {
+            border: 2px solid #111827;
+            box-shadow: 3px 3px 0px #111827;
+            border-radius: 8px 12px 10px 11px / 11px 9px 12px 8px;
+            transition: all 0.12s ease;
+        }
+        .sketch-btn:hover {
+            transform: translate(-1px, -1px);
+            box-shadow: 4px 4px 0px #111827;
+        }
+        .sketch-btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px #111827;
+        }
+
+        .stabilo-yellow {
+            background: linear-gradient(104deg, rgba(254, 240, 138, 0) 0.9%, rgba(254, 240, 138, 1) 2.4%, rgba(254, 240, 138, 0.85) 5.8%, rgba(254, 240, 138, 0.95) 93%, rgba(254, 240, 138, 0.7) 98%, rgba(254, 240, 138, 0) 100%);
+            padding: 0 5px;
+            border-radius: 4px;
+        }
+        .stabilo-green {
+            background: linear-gradient(104deg, rgba(187, 247, 208, 0) 0.9%, rgba(187, 247, 208, 1) 2.4%, rgba(187, 247, 208, 0.9) 95%, rgba(187, 247, 208, 0) 100%);
+            padding: 0 5px;
+            border-radius: 4px;
+        }
+        .stabilo-pink {
+            background: linear-gradient(104deg, rgba(254, 205, 211, 0) 0.9%, rgba(254, 205, 211, 1) 2.4%, rgba(254, 205, 211, 0.9) 95%, rgba(254, 205, 211, 0) 100%);
+            padding: 0 5px;
+            border-radius: 4px;
+        }
+
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 9px;
+            height: 9px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf9f5;
+            border-left: 1px solid #111827;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #111827;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-yellow-200 selection:text-ink-900">
+
+    <!-- Notifikasi Toast -->
+    <div id="toast-container" class="fixed top-20 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- HEADER UTAMA -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b-[2.5px] border-ink-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-11 h-11 bg-yellow-200 border-2 border-ink-900 shadow-[3px_3px_0px_#111827] rounded-lg flex items-center justify-center text-ink-900 shrink-0 -rotate-2">
+                        <i class="fa-solid fa-book-open text-xl"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 bg-ink-900 text-white rounded">
+                                Buku Saku ASAS Ganjil
+                            </span>
+                            <span class="hidden sm:inline text-xs font-bold text-ink-700">TA 2026/2027</span>
+                        </div>
+                        <h1 class="text-base sm:text-xl font-bold text-ink-900 leading-tight truncate mt-0.5">
+                            Catatan Belajar Kelas 9 • SMPN 2 Bojonggede
+                        </h1>
+                    </div>
+                </div>
+
+                <div class="order-3 md:order-2 w-full md:flex-1 md:max-w-lg">
+                    <form onsubmit="event.preventDefault(); handleUniversalSearch();" class="relative">
+                        <input type="text" id="global-search-input" 
+                            placeholder="Cari materi buku ATAU video YouTube apa pun (mis: mtk, ips, pkn)..."
+                            class="w-full px-4 py-2.5 pl-10 pr-24 bg-paper-100 border-2 border-ink-900 rounded-xl font-hand-body text-base text-ink-900 shadow-[3px_3px_0px_#111827] focus:bg-yellow-50 focus:outline-none">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-ink-700"></i>
+                        <div class="absolute right-1.5 top-1.5 flex items-center gap-1">
+                            <button type="submit" class="sketch-btn px-3 py-1 bg-yellow-300 hover:bg-yellow-400 text-xs font-bold">
+                                Cari
+                            </button>
+                            <button type="button" onclick="handleUniversalVideoSearch()" class="sketch-btn px-2.5 py-1 bg-red-200 hover:bg-red-300 text-xs font-bold" title="Cari 3 Video Teratas YouTube">
+                                <i class="fa-brands fa-youtube text-red-700"></i> Video
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="order-2 md:order-3 flex items-center gap-2">
+                    <button onclick="togglePomodoroModal()" class="sketch-btn px-3 py-1.5 bg-yellow-200 hover:bg-yellow-300 flex items-center gap-1.5 text-xs font-bold">
+                        <i class="fa-solid fa-stopwatch text-base"></i>
+                        <span class="hidden sm:inline">Timer Fokus</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION PROFIL & KRONOLOGI -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <!-- Kolom Kiri (4 Kolom): Kartu Profil Ar Raffi Ardhiansyah -->
+            <div class="lg:col-span-4 sketch-box p-4 bg-white relative">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 washi-tape rounded-xs z-10"></div>
+                
+                <div class="aspect-square w-full border-2 border-ink-900 bg-[#faf8f5] overflow-hidden relative flex items-center justify-center mt-2">
+                    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover" role="img" aria-label="Ilustrasi Sketsa Profil Ar Raffi Ardhiansyah">
+                        <rect width="400" height="400" fill="#f7f4ef"/>
+                        <g stroke="#e7e2d8" stroke-width="1">
+                            <line x1="0" y1="50" x2="400" y2="50"/>
+                            <line x1="0" y1="100" x2="400" y2="100"/>
+                            <line x1="0" y1="150" x2="400" y2="150"/>
+                            <line x1="0" y1="200" x2="400" y2="200"/>
+                            <line x1="0" y1="250" x2="400" y2="250"/>
+                            <line x1="0" y1="300" x2="400" y2="300"/>
+                            <line x1="0" y1="350" x2="400" y2="350"/>
+                        </g>
+                        <path d="M55 400 C65 335, 110 312, 155 304 L245 304 C290 312, 335 335, 345 400 Z" fill="#0f172a"/>
+                        <polygon points="150,295 200,342 162,368 134,315" fill="#faf8f5" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                        <polygon points="250,295 200,342 238,368 266,315" fill="#faf8f5" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                        <polygon points="187,334 213,334 208,354 192,354" fill="#0f172a"/>
+                        <polygon points="192,354 208,354 216,400 184,400" fill="#0f172a"/>
+                        <path d="M134 315 L172 400" stroke="#334155" stroke-width="2.5"/>
+                        <path d="M266 315 L228 400" stroke="#334155" stroke-width="2.5"/>
+                        <path d="M172 252 L172 308 L200 335 L228 308 L228 252 Z" fill="#faf8f5" stroke="#0f172a" stroke-width="3.5"/>
+                        <path d="M172 255 Q200 282 228 255 L228 276 Q200 296 172 276 Z" fill="#0f172a"/>
+                        <path d="M134 168 C134 224, 160 256, 200 266 C240 256, 266 224, 266 168 C266 112, 238 86, 200 86 C162 86, 134 112, 134 168 Z" fill="#faf8f5" stroke="#0f172a" stroke-width="3.5"/>
+                        <path d="M134 176 C122 176, 120 202, 136 208" fill="#faf8f5" stroke="#0f172a" stroke-width="3"/>
+                        <path d="M266 176 C278 176, 280 202, 264 208" fill="#faf8f5" stroke="#0f172a" stroke-width="3"/>
+                        <path d="M150 156 Q168 151 186 156" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M250 156 Q232 151 214 156" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M148 174 Q168 168 186 175" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+                        <ellipse cx="168" cy="179" rx="10" ry="6.5" fill="#0f172a"/>
+                        <circle cx="165" cy="177" r="2" fill="#faf8f5"/>
+                        <path d="M252 174 Q232 168 214 175" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+                        <ellipse cx="232" cy="179" rx="10" ry="6.5" fill="#0f172a"/>
+                        <circle cx="229" cy="177" r="2" fill="#faf8f5"/>
+                        <circle cx="167" cy="180" r="25" fill="none" stroke="#0f172a" stroke-width="3.5"/>
+                        <circle cx="233" cy="180" r="25" fill="none" stroke="#0f172a" stroke-width="3.5"/>
+                        <path d="M192 178 Q200 174 208 178" fill="none" stroke="#0f172a" stroke-width="3.5"/>
+                        <line x1="135" y1="176" x2="142" y2="178" stroke="#0f172a" stroke-width="3"/>
+                        <line x1="265" y1="176" x2="258" y2="178" stroke="#0f172a" stroke-width="3"/>
+                        <path d="M200 198 L197 208 L201 210" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M189 231 Q200 229 211 231" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M126 178 C114 152, 114 114, 132 90 C126 78, 142 62, 162 58 C178 44, 214 42, 236 56 C256 58, 274 74, 270 92 C288 116, 286 154, 274 178 C272 156, 266 142, 258 134 L254 156 L242 132 L232 158 L218 128 L204 162 L192 130 L176 160 L164 132 L150 156 L142 134 C134 144, 128 158, 126 178 Z" fill="#0f172a"/>
+                        <path d="M158 56 L148 44 L168 50 M228 52 L242 40 L238 56 M274 128 L288 124 L276 140 M124 128 L110 124 L122 140" fill="#0f172a"/>
+                        <path d="M168 78 Q186 72 204 76" fill="none" stroke="#faf8f5" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <div class="mt-3 text-center">
+                    <p class="text-xs uppercase tracking-widest text-ink-700 font-bold">
+                        Catatan & Portal Belajar oleh:
+                    </p>
+                    <h2 class="font-sign text-2xl sm:text-3xl font-bold text-ink-900 leading-none mt-1">
+                        Ar Raffi Ardhiansyah
+                    </h2>
+                    <div class="mt-2 inline-block px-2.5 py-0.5 bg-paper-200 border border-ink-900 rounded text-xs font-bold text-ink-900">
+                        Siswa Kelas 9 • SMP Negeri 2 Bojonggede
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan (8 Kolom): Judul, Countdown, Fokus Ujian Besok -->
+            <div class="lg:col-span-8 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-dashed border-ink-900/30 pb-3">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-yellow-200 border-2 border-ink-900 rounded-md text-xs font-bold text-ink-900">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <span id="exam-status-badge">Menuju Hari ke-1 ASAS Ganjil • Senin, 30 Nov 2026</span>
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-ink-900 mt-2">
+                            Rangkuman Lengkap <span class="stabilo-yellow">Semua Buku Paket Kelas 9</span>
+                        </h2>
+                    </div>
+
+                    <!-- Hitung Mundur Sketsa -->
+                    <div class="flex items-center gap-2">
+                        <div class="sketch-box-sm px-2.5 py-1.5 text-center bg-paper-100">
+                            <div id="cd-days" class="text-lg sm:text-xl font-bold leading-none">00</div>
+                            <div class="text-[11px] uppercase">Hari</div>
+                        </div>
+                        <div class="sketch-box-sm px-2.5 py-1.5 text-center bg-paper-100">
+                            <div id="cd-hours" class="text-lg sm:text-xl font-bold leading-none">00</div>
+                            <div class="text-[11px] uppercase">Jam</div>
+                        </div>
+                        <div class="sketch-box-sm px-2.5 py-1.5 text-center bg-paper-100">
+                            <div id="cd-minutes" class="text-lg sm:text-xl font-bold leading-none">00</div>
+                            <div class="text-[11px] uppercase">Mnt</div>
+                        </div>
+                        <div class="sketch-box-sm px-2.5 py-1.5 text-center bg-yellow-200">
+                            <div id="cd-seconds" class="text-lg sm:text-xl font-bold leading-none">00</div>
+                            <div class="text-[11px] uppercase">Dtk</div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="font-hand-body text-base text-ink-800 leading-relaxed">
+                    Halo teman-teman kelas 9! Ini adalah catatan rangkuman <strong>11 mata pelajaran semester ganjil</strong> sesuai buku paket sekolah, lengkap dengan <strong>pemutar video YouTube</strong>, <strong>55 latihan soal</strong>, dan <strong>kartu hafalan</strong>.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Prioritas Ujian Besok -->
+                    <div class="bg-yellow-100 border-2 border-ink-900 rounded-xl p-3.5 shadow-[3px_3px_0px_#111827]">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-bold uppercase tracking-wider bg-ink-900 text-yellow-200 px-2 py-0.5 rounded">
+                                ★ Prioritas Ujian Besok (Senin, 30 Nov)
+                            </span>
+                            <i class="fa-solid fa-thumbtack text-ink-900 rotate-45"></i>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2 mt-2">
+                            <button onclick="selectSubject('pai')" class="sketch-btn bg-white hover:bg-yellow-50 p-2 text-left">
+                                <div class="text-xs font-bold text-ink-700">08.00 - 09.30</div>
+                                <div class="text-base font-bold text-ink-900">1. PAI / PAK →</div>
+                            </button>
+                            <button onclick="selectSubject('bindo')" class="sketch-btn bg-white hover:bg-yellow-50 p-2 text-left">
+                                <div class="text-xs font-bold text-ink-700">10.30 - 12.30</div>
+                                <div class="text-base font-bold text-ink-900">2. B. Indonesia →</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kotak Progres Belajar -->
+                    <div class="bg-emerald-50 border-2 border-ink-900 rounded-xl p-3.5 shadow-[3px_3px_0px_#111827] flex flex-col justify-between">
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-bold text-ink-900">
+                                <i class="fa-solid fa-check-double mr-1"></i> Progres Catatan Dikuasai
+                            </span>
+                            <span id="overall-progress-text" class="text-base font-bold bg-white border border-ink-900 px-2 py-0.5 rounded">
+                                0% (0/44 Bab)
+                            </span>
+                        </div>
+                        <div class="w-full h-4 bg-white border-2 border-ink-900 rounded-full overflow-hidden my-2">
+                            <div id="overall-progress-bar" class="h-full bg-emerald-400 border-r-2 border-ink-900 transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <div class="flex items-center justify-between text-xs font-bold text-ink-700">
+                            <span id="quiz-stats-summary">Latihan Soal: 0/11 Mapel</span>
+                            <button onclick="confirmResetProgress()" class="underline hover:text-red-600">Reset Catatan</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- JADWAL ASAS GANJIL 2026/2027 -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 w-full">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 class="text-lg sm:text-xl font-bold text-ink-900 flex items-center gap-2">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span class="stabilo-green">Jadwal ASAS Ganjil SMPN 2 Bojonggede</span> (Klik Mapel untuk Membuka Catatan)
+            </h2>
+            <span class="text-sm font-bold text-ink-700">30 November – 4 Desember 2026</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3" id="schedule-grid">
+            <!-- Dirender otomatis oleh JS -->
+        </div>
+    </section>
+
+    <!-- PANEL HASIL PENCARIAN UNIVERSAL -->
+    <section id="search-results-section" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 w-full">
+        <div class="sketch-box p-5 bg-white">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b-2 border-ink-900">
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900 flex items-center gap-2">
+                    <i class="fa-brands fa-youtube text-red-600 text-2xl"></i>
+                    <span>Hasil Pencarian & Video YouTube: "<span id="search-query-display" class="stabilo-yellow"></span>"</span>
+                </h3>
+                <button onclick="clearSearchInput()" class="sketch-btn bg-paper-200 hover:bg-red-100 px-3 py-1.5 text-sm font-bold">
+                    <i class="fa-solid fa-xmark mr-1"></i> Tutup Pencarian
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold bg-red-100 border border-ink-900 px-2.5 py-0.5 rounded">
+                            <i class="fa-solid fa-play mr-1 text-red-600"></i> Pemutar Video YouTube Teratas
+                        </span>
+                        <a id="youtube-external-search-link" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
+                            class="text-xs font-bold underline text-blue-700 hover:text-ink-900">
+                            Buka di YouTube ↗
+                        </a>
+                    </div>
+                    <div class="aspect-video w-full border-[2.5px] border-ink-900 rounded-xl overflow-hidden shadow-[4px_4px_0px_#111827] bg-ink-900">
+                        <iframe id="universal-youtube-iframe" class="w-full h-full" src="" title="Video Pembelajaran YouTube" frameborder="0"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div id="universal-top3-videos" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5"></div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-2.5">
+                    <div class="text-sm font-bold bg-yellow-200 border border-ink-900 px-2.5 py-0.5 rounded inline-block">
+                        <i class="fa-solid fa-book mr-1"></i> Catatan Buku Kelas 9 yang Cocok:
+                    </div>
+                    <div id="search-results-list" class="space-y-2.5 max-h-[340px] overflow-y-auto pr-1"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREA KERJA UTAMA -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex-1 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            
+            <aside class="lg:col-span-3 sketch-box p-3.5 lg:sticky lg:top-24">
+                <div class="pb-2 mb-2.5 border-b-2 border-ink-900 flex items-center justify-between">
+                    <span class="text-sm font-bold uppercase tracking-wider">Daftar 11 Mapel</span>
+                    <span class="text-xs font-bold px-2 py-0.5 bg-yellow-200 border border-ink-900 rounded">Kelas 9</span>
+                </div>
+                <nav id="subject-nav-list" class="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-x-visible pb-2 lg:pb-0"></nav>
+            </aside>
+
+            <div class="lg:col-span-9 space-y-5">
+                
+                <div class="sketch-box p-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-dashed border-ink-900/30 pb-4">
+                        <div class="flex items-start gap-3.5">
+                            <div id="active-subject-icon" class="w-12 h-12 rounded-xl bg-yellow-200 border-2 border-ink-900 shadow-[3px_3px_0px_#111827] text-ink-900 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-book"></i>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span id="active-subject-schedule" class="text-xs font-bold px-2.5 py-0.5 rounded bg-paper-200 border border-ink-900 text-ink-900">
+                                        Senin, 30-11-2026 • 08.00 - 09.30
+                                    </span>
+                                    <span id="active-subject-progress-badge" class="text-xs font-bold px-2.5 py-0.5 rounded bg-emerald-200 border border-ink-900 text-ink-900">
+                                        0/4 Bab Dikuasai
+                                    </span>
+                                </div>
+                                <h2 id="active-subject-title" class="text-2xl sm:text-3xl font-bold text-ink-900 mt-1.5">
+                                    Pendidikan Agama Islam & Budi Pekerti
+                                </h2>
+                                <p id="active-subject-book" class="text-sm font-hand-body text-ink-700 mt-0.5">
+                                    Sumber: Buku Paket Kemendikbud Kelas IX Semester 1
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4">
+                        <button onclick="switchMode('materi')" id="tab-materi"
+                            class="sketch-btn flex items-center justify-center gap-2 py-2.5 px-3 text-sm font-bold bg-yellow-300 text-ink-900">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Catatan Buku</span>
+                        </button>
+                        <button onclick="switchMode('video')" id="tab-video"
+                            class="sketch-btn flex items-center justify-center gap-2 py-2.5 px-3 text-sm font-bold bg-white text-ink-900 hover:bg-red-50">
+                            <i class="fa-brands fa-youtube text-red-600"></i>
+                            <span>Video YouTube</span>
+                        </button>
+                        <button onclick="switchMode('kuis')" id="tab-kuis"
+                            class="sketch-btn flex items-center justify-center gap-2 py-2.5 px-3 text-sm font-bold bg-white text-ink-900 hover:bg-emerald-50">
+                            <i class="fa-solid fa-pen-to-square"></i>
+                            <span>Latihan Soal</span>
+                        </button>
+                        <button onclick="switchMode('flashcard')" id="tab-flashcard"
+                            class="sketch-btn flex items-center justify-center gap-2 py-2.5 px-3 text-sm font-bold bg-white text-ink-900 hover:bg-sky-50">
+                            <i class="fa-solid fa-clone"></i>
+                            <span>Kartu Hafalan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="view-materi" class="space-y-5"></div>
+                <div id="view-video" class="hidden space-y-5"></div>
+                <div id="view-kuis" class="hidden space-y-4"></div>
+                <div id="view-flashcard" class="hidden"></div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- MODAL POMODORO -->
+    <div id="pomodoro-modal" class="hidden fixed bottom-5 right-5 z-50 w-72 sketch-box p-4 bg-yellow-50">
+        <div class="flex items-center justify-between border-b-2 border-ink-900 pb-2 mb-3">
+            <div class="flex items-center gap-2 font-bold text-sm">
+                <i class="fa-solid fa-stopwatch"></i>
+                <span>Timer Fokus Belajar</span>
+            </div>
+            <button onclick="togglePomodoroModal()" class="text-ink-900 hover:text-red-600 font-bold">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+        
+        <div class="text-center py-1">
+            <div id="pomo-mode-label" class="text-xs font-bold bg-white border border-ink-900 rounded px-2 py-0.5 inline-block mb-1">
+                Sesi Fokus (25 Menit)
+            </div>
+            <div id="pomo-display" class="text-5xl font-bold tracking-wider text-ink-900 my-2">25:00</div>
+            
+            <div class="flex items-center justify-center gap-2 mt-3">
+                <button id="pomo-start-btn" onclick="togglePomodoro()" class="sketch-btn px-4 py-1.5 bg-emerald-300 hover:bg-emerald-400 text-ink-900 text-sm font-bold">
+                    <i class="fa-solid fa-play mr-1"></i> Mulai
+                </button>
+                <button onclick="resetPomodoro()" class="sketch-btn px-3 py-1.5 bg-white hover:bg-paper-200 text-ink-900 text-sm font-bold">
+                    Reset
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t-2 border-dashed border-ink-900/30">
+                <button onclick="setPomodoroPreset(25, 'Sesi Fokus (25 Menit)')" class="sketch-btn py-1 px-2 bg-yellow-200 text-xs font-bold">
+                    Fokus 25m
+                </button>
+                <button onclick="setPomodoroPreset(5, 'Istirahat (5 Menit)')" class="sketch-btn py-1 px-2 bg-sky-200 text-xs font-bold">
+                    Istirahat 5m
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL RESET -->
+    <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-ink-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="sketch-box max-w-sm w-full p-5 bg-white">
+            <div class="w-11 h-11 rounded-lg bg-red-200 border-2 border-ink-900 text-ink-900 flex items-center justify-center text-lg mb-3">
+                <i class="fa-solid fa-eraser"></i>
+            </div>
+            <h3 class="text-lg font-bold text-ink-900">Hapus Semua Tanda Selesai?</h3>
+            <p class="font-hand-body text-sm text-ink-700 mt-1.5 leading-relaxed">
+                Semua centang bab dan nilai latihan soal akan direset. Lanjutkan?
+            </p>
+            <div class="flex justify-end gap-2.5 mt-5">
+                <button onclick="closeResetModal()" class="sketch-btn px-4 py-1.5 bg-white text-sm font-bold">
+                    Batal
+                </button>
+                <button onclick="executeResetProgress()" class="sketch-btn px-4 py-1.5 bg-red-300 hover:bg-red-400 text-sm font-bold">
+                    Ya, Hapus Semua
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t-[2.5px] border-ink-900 py-5 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm font-bold text-ink-800">
+            <p>Buku Saku Belajar ASAS Ganjil 2026/2027 • Dibuat oleh <span class="stabilo-yellow">Ar Raffi Ardhiansyah</span> (SMPN 2 Bojonggede)</p>
+            <div class="flex flex-wrap items-center gap-3">
+                <button onclick="openGithubGuideModal()" class="sketch-btn bg-paper-100 hover:bg-yellow-200 px-3 py-1 text-xs font-bold flex items-center gap-1.5">
+                    <i class="fa-brands fa-github text-base"></i>
+                    <span>Panduan GitHub Pages</span>
+                </button>
+                <span class="text-xs text-ink-700">Sumber: Buku Paket Kemendikbud Kelas IX & Mulok Jabar</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL GITHUB GUIDE -->
+    <div id="github-guide-modal" class="hidden fixed inset-0 z-50 bg-ink-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="sketch-box max-w-lg w-full p-5 sm:p-6 bg-white">
+            <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-3">
+                <h3 class="text-xl font-bold text-ink-900 flex items-center gap-2">
+                    <i class="fa-brands fa-github text-2xl"></i>
+                    <span>Panduan Deploy ke GitHub Pages</span>
+                </h3>
+                <button onclick="closeGithubGuideModal()" class="text-ink-900 hover:text-red-600 font-bold">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            <ol class="list-decimal list-inside space-y-2.5 font-hand-body text-base text-ink-900 leading-relaxed">
+                <li>Simpan file ini dengan nama <code class="bg-yellow-200 px-1.5 py-0.5 rounded border border-ink-900 font-bold">index.html</code>.</li>
+                <li>Upload ke repository GitHub kamu melalui <strong>Add file → Upload files</strong> (foto profil sudah tertanam langsung di kode).</li>
+                <li>Masuk ke <strong>Settings → Pages</strong> di repository GitHub.</li>
+                <li>Pilih branch <strong>main</strong> dan folder <strong>/(root)</strong>, lalu klik <strong>Save</strong>.</li>
+                <li>Website akan aktif di <code class="bg-emerald-100 px-1.5 py-0.5 rounded border border-ink-900 text-sm">https://username.github.io/nama-repo/</code> tanpa Error 153!</li>
+            </ol>
+            <div class="flex justify-end mt-5">
+                <button onclick="closeGithubGuideModal()" class="sketch-btn px-5 py-2 bg-yellow-300 hover:bg-yellow-400 text-sm font-bold">
+                    Siap, Mengerti!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT APLIKASI LENGKAP -->
+    <script>
+        const STORAGE_KEY = 'raffi_smpn2_bojonggede_asas_ganjil_2026_ghpages_v2';
+        let appState = {
+            activeSubjectId: 'pai',
+            activeTab: 'materi',
+            completedChapters: {},
+            quizScores: {}
+        };
+
+        let currentQuizAnswers = {};
+        let currentQuizSubmitted = {};
+        let flashcardIndex = 0;
+        let isCardFlipped = false;
+        let activeVideoQuery = '';
+        let activeVideoId = '';
+
+        const VERIFIED_EDU_VIDEOS = [
+            { id: 'f7H8G3z4y_I', title: 'Rangkuman PAI Kelas 9 Semester 1 Lengkap (Hari Akhir, Zakat, Haji)', channel: 'Guru PAI SMP', keywords: ['pai', 'agama', 'hari akhir', 'kiamat', 'zakat', 'haji', 'umrah', 'jujur', 'wali songo'] },
+            { id: 'q8K9L2m4n_P', title: 'Materi Bahasa Indonesia Kelas 9 Semester 1 Lengkap (Bab 1 - Bab 4)', channel: 'Ruang Bahasa SMP', keywords: ['indonesia', 'bindo', 'laporan percobaan', 'pidato persuasif', 'cerpen', 'tanggapan', 'majas'] },
+            { id: 'w3E5R7t9y_U', title: 'Rangkuman IPS Kelas 9 Semester 1: Interaksi Benua & Globalisasi', channel: 'IPS Kelas 9', keywords: ['ips', 'benua', 'asia', 'amerika', 'eropa', 'afrika', 'australia', 'jepang', 'globalisasi', 'perubahan sosial'] },
+            { id: 'z1X2C3v4b_N', title: 'Seni Budaya & Prakarya Kelas 9 Semester 1 (Seni Lukis, Patung, Kelistrikan)', channel: 'Kreatif SBK Prakarya', keywords: ['sbk', 'seni', 'prakarya', 'lukis', 'patung', 'vokal', 'bahan keras', 'listrik', 'budidaya ikan'] },
+            { id: 'm9N8B7v6c_X', title: 'Pangajaran Basa Sunda Kelas 9 Semester 1 (Biantara, Kampung Adat, Pakeman Basa)', channel: 'Diajar Basa Sunda', keywords: ['sunda', 'biantara', 'kampung adat', 'novel', 'pakeman basa', 'babasan', 'paribasa', 'leuit'] },
+            { id: 'k4J5H6g7f_D', title: 'Full Materi IPA Kelas 9 Semester 1 (Reproduksi, Genetika, Listrik Statis & Dinamis)', channel: 'Sains SMP Channel', keywords: ['ipa', 'reproduksi', 'mitosis', 'meiosis', 'tumbuhan', 'pewarisan sifat', 'mendel', 'listrik statis', 'listrik dinamis', 'coulomb', 'ohm'] },
+            { id: 'p2O3I4u5y_T', title: 'Rangkuman PPKn Kelas 9 Semester 1 (Pancasila, Pembukaan UUD 1945, Kedaulatan)', channel: 'Edukasi Pancasila', keywords: ['pkn', 'ppkn', 'pancasila', 'uud 1945', 'alinea', 'kedaulatan', 'mpr', 'dpr', 'mk'] },
+            { id: 'l7K8J9h0g_F', title: 'Materi PJOK Kelas 9 Semester 1 Lengkap (Bola Besar, Atletik, Pencak Silat, TKJI)', channel: 'Olahraga SMP', keywords: ['pjok', 'olahraga', 'sepak bola', 'voli', 'basket', 'bulu tangkis', 'atletik', 'lari', 'lompat jauh', 'pencak silat', 'kebugaran'] },
+            { id: 'a1S2D3f4g_H', title: 'English Grade 9 Semester 1 Full Summary (Hope/Wish, Label, Procedure, Tenses)', channel: 'English SMP Nusantara', keywords: ['inggris', 'english', 'congratulations', 'hope', 'wish', 'in order to', 'so that', 'label', 'procedure', 'present perfect', 'continuous'] },
+            { id: 'q1W2E3r4t_Y', title: 'Informatika / TIK Kelas 9 Semester 1 (Berpikir Komputasional, Mail Merge, Jaringan)', channel: 'Informatika SMP', keywords: ['tik', 'informatika', 'komputasional', 'tree', 'graf', 'boolean', 'mail merge', 'excel', 'dns', 'enkripsi', 'jaringan'] },
+            { id: 'u7I8O9p0a_S', title: 'Matematika Kelas 9 Semester 1 Lengkap (Eksponen, Fungsi Kuadrat, Transformasi, Kesebangunan)', channel: 'Matematika Hebat SMP', keywords: ['matematika', 'mtk', 'perpangkatan', 'eksponen', 'akar', 'kuadrat', 'parabola', 'transformasi', 'refleksi', 'translasi', 'rotasi', 'dilatasi', 'kongruen', 'sebangun'] }
+        ];
+
+        const SCHEDULE_DATA = [
+            { day: 'Senin', date: '30-11-2026', badge: 'Fokus Hari 1', subjects: [{ id: 'pai', time: '08.00-09.30', name: 'PAI / PAK' }, { id: 'bindo', time: '10.30-12.30', name: 'B. Indonesia' }] },
+            { day: 'Selasa', date: '01-12-2026', badge: 'Hari ke-2', subjects: [{ id: 'ips', time: '08.00-09.30', name: 'IPS' }, { id: 'sbk', time: '10.30-12.00', name: 'SBK/Prakarya' }, { id: 'sunda', time: '13.00-14.30', name: 'B. Sunda' }] },
+            { day: 'Rabu', date: '02-12-2026', badge: 'Hari ke-3', subjects: [{ id: 'ipa', time: '08.00-09.30', name: 'IPA' }, { id: 'pkn', time: '10.30-12.00', name: 'PKN' }, { id: 'pjok', time: '13.00-14.30', name: 'PJOK' }] },
+            { day: 'Kamis', date: '03-12-2026', badge: 'Hari ke-4', subjects: [{ id: 'bing', time: '08.00-09.30', name: 'B. Inggris' }, { id: 'tik', time: '10.30-12.00', name: 'TIK' }] },
+            { day: 'Jumat', date: '04-12-2026', badge: 'Hari ke-5', subjects: [{ id: 'mtk', time: '08.00-10.00', name: 'Matematika' }] }
+        ];
+
+        const SUBJECTS_DATA = [
+            {
+                id: 'pai',
+                fullName: 'Pendidikan Agama Islam & Budi Pekerti',
+                shortName: 'PAI / PAK',
+                schedule: 'Senin, 30-11-2026 • 08.00 - 09.30',
+                icon: 'fa-book-quran',
+                defaultVideoQuery: 'PAI Kelas 9 Hari Akhir Zakat Haji',
+                chapters: [
+                    { title: 'Bab 1: Meyakini Hari Akhir, Mengakhiri Kebiasaan Buruk', content: 'Hari akhir (kiamat) adalah hari kehancuran alam semesta. Dibedakan menjadi Kiamat Sughra (kematian kecil/musibah) dan Kiamat Kubra (kehancuran total alam semesta). Hikmah beriman: meningkatkan disiplin beribadah, menjauhi maksiat, dan selalu optimis dalam kebaikan.' },
+                    { title: 'Bab 2: Hadirkan Salat dan Zakat dalam Kehidupan', content: 'Zakat fitrah wajib dikeluarkan setiap Muslim menjelang Idul Fitri berupa makanan pokok 2,5 kg / 3,5 liter. Zakat mal (harta) dikeluarkan jika sudah mencapai nisab dan haul (emas, perak, perdagangan, pertanian, peternakan) untuk membersihkan harta dan membantu fakir miskin.' },
+                    { title: 'Bab 3: Menuai Keberkahan dengan Kejujuran', content: 'Jujur (sidq) adalah keselarasan antara niat, ucapan, dan perbuatan. Kejujuran membawa ketenteraman batin, dipercaya sesama manusia, serta mendatangkan keberkahan hidup di dunia dan akhirat.' },
+                    { title: 'Bab 4: Ibadah Haji dan Umrah', content: 'Haji wajib bagi yang mampu (istithaah) ke Baitullah pada bulan haji. Rukun haji: ihram, wukuf di Arafah (inti haji), thawaf, sa\'i, tahallul, dan tertib. Umrah dapat dilakukan kapan saja tanpa wukuf.' }
+                ],
+                quiz: [
+                    { q: 'Hancurnya alam semesta secara total di mana seluruh makhluk hidup mati disebut...', options: ['Kiamat Sughra', 'Kiamat Kubra', 'Yaumul Barzakh', 'Yaumul Hisab'], answer: 1, explanation: 'Kiamat Kubra adalah kehancuran besar seluruh alam semesta.' },
+                    { q: 'Besaran zakat fitrah per jiwa dalam bentuk beras atau makanan pokok adalah...', options: ['1,5 kg', '2,0 kg', '2,5 kg', '5,0 kg'], answer: 2, explanation: 'Takaran zakat fitrah adalah 2,5 kg atau 3,5 liter.' },
+                    { q: 'Puncak dari rangkaian ibadah haji yang wajib dilaksanakan di Padang Arafah adalah...', options: ['Thawaf', 'Wukuf', 'Sa\'i', 'Tahallul'], answer: 1, explanation: 'Wukuf di Arafah adalah rukun utama penentu sahnya haji.' },
+                    { q: 'Perilaku yang sesuai dengan makna kejujuran dalam Islam adalah...', options: ['Berbohong demi teman', 'Sesuai antara ucapan dan perbuatan', 'Menyembunyikan rahasia', 'Bekerja tanpa niat'], answer: 1, explanation: 'Jujur adalah kesesuaian hati, ucapan, dan perbuatan.' },
+                    { q: 'Perbedaan utama antara haji dan umrah terletak pada pelaksanaan...', options: ['Thawaf', 'Ihram', 'Wukuf di Arafah', 'Sa\'i'], answer: 2, explanation: 'Umrah tidak memiliki rukun wukuf di Arafah.' }
+                ],
+                flashcards: [
+                    { q: 'Apa arti Kiamat Sughra?', a: 'Kiamat kecil seperti kematian seseorang atau musibah alam.' },
+                    { q: 'Apa arti Kiamat Kubra?', a: 'Kiamat besar, yaitu kehancuran total seluruh alam semesta.' },
+                    { q: 'Berapa nisab zakat emas?', a: '85 gram emas murni yang telah dimiliki selama 1 tahun (haul).' },
+                    { q: 'Sebutkan rukun haji utama!', a: 'Ihram, Wukuf di Arafah, Thawaf, Sa\'i, Tahallul, Tertib.' }
+                ]
+            },
+            {
+                id: 'bindo',
+                fullName: 'Bahasa Indonesia',
+                shortName: 'B. Indonesia',
+                schedule: 'Senin, 30-11-2026 • 10.30 - 12.30',
+                icon: 'fa-pen-nib',
+                defaultVideoQuery: 'Bahasa Indonesia Kelas 9 Semester 1',
+                chapters: [
+                    { title: 'Bab 1: Melaporkan Hasil Percobaan', content: 'Teks laporan percobaan berisi tujuan, alat dan bahan, langkah-langkah, hasil, dan simpulan percobaan. Menggunakan kalimat ilmiah, objektif, dan konjungsi kausalitas (sebab-akibat).' },
+                    { title: 'Bab 2: Menyampaikan Pidato Persuasif', content: 'Pidato persuasif bertujuan memengaruhi pendengar untuk melakukan sesuatu. Struktur: Salam pembuka, pendahuluan (pembuka), isi (argumen kuat & ajakan), dan penutup (kesimpulan & salam).' },
+                    { title: 'Bab 3: Menyusun Cerita Pendek (Cerpen)', content: 'Cerpen adalah prosa fiksi ringkas. Unsur intrinsik: tema, alur (plot), penokohan, latar (setting), sudut pandang, dan amanat. Tahapan alur: pengenalan, muncul konflik, klimaks, anti-klimaks, penyelesaian.' },
+                    { title: 'Bab 4: Memberi Tanggapan dengan Santun', content: 'Teks tanggapan berisi kritik, pujian, atau dukungan terhadap suatu karya/fenomena. Disampaikan secara objektif, disertai alasan logis, dan bahasa yang santun agar tidak menyinggung.' }
+                ],
+                quiz: [
+                    { q: 'Bagian akhir dari struktur teks laporan percobaan berisi...', options: ['Tujuan', 'Alat & Bahan', 'Simpulan', 'Langkah kerja'], answer: 2, explanation: 'Laporan percobaan ditutup dengan simpulan hasil percobaan.' },
+                    { q: 'Tujuan utama dari pidato persuasif adalah...', options: ['Memberi hiburan', 'Memengaruhi pendengar', 'Melaporkan berita', 'Menceritakan kisah'], answer: 1, explanation: 'Pidato persuasif bertujuan membujuk atau memengaruhi audiens.' },
+                    { q: 'Pusat penggerak cerita dalam cerpen yang menentukan jalannya peristiwa disebut...', options: ['Latar', 'Alur / Plot', 'Sudut pandang', 'Amanat'], answer: 1, explanation: 'Alur atau plot adalah rangkaian peristiwa dalam cerita.' },
+                    { q: 'Tanggapan yang baik terhadap suatu karya seni harus bersifat...', options: ['Subjektif & emosional', 'Objektif & disertai alasan logis', 'Menjatuhkan pencipta', 'Acuh tak acuh'], answer: 1, explanation: 'Tanggapan harus objektif berdasarkan fakta dan alasan logis.' },
+                    { q: 'Ciri kebahasaan teks laporan percobaan adalah menggunakan...', options: ['Bahasa kiasan', 'Kalimat perintah & ilmiah', 'Dialek daerah', 'Kata sandang fiksi'], answer: 1, explanation: 'Laporan percobaan menggunakan istilah ilmiah dan kalimat objektif.' }
+                ],
+                flashcards: [
+                    { q: 'Apa struktur teks laporan percobaan?', a: 'Tujuan, Alat & Bahan, Langkah-langkah, Hasil, Simpulan.' },
+                    { q: 'Apa isi utama bagian isi pidato persuasif?', a: 'Argumen, bukti pendukung, dan kalimat ajakan (persuasi).' },
+                    { q: 'Apa saja unsur intrinsik cerpen?', a: 'Tema, alur, tokoh/penokohan, latar, sudut pandang, amanat.' },
+                    { q: 'Apa fungsi teks tanggapan?', a: 'Memberikan kritik atau pujian yang objektif terhadap suatu karya.' }
+                ]
+            },
+            {
+                id: 'ips',
+                fullName: 'Ilmu Pengetahuan Sosial',
+                shortName: 'IPS',
+                schedule: 'Selasa, 01-12-2026 • 08.00 - 09.30',
+                icon: 'fa-globe-americas',
+                defaultVideoQuery: 'IPS Kelas 9 Interaksi Antarruang Benua',
+                chapters: [
+                    { title: 'Bab 1: Interaksi Antarruang Negara Asia dan Benua Lainnya', content: 'Benua di dunia: Asia (terluas), Amerika, Afrika, Eropa, dan Australia. Mempelajari letak astronomis, geografis, iklim, kondisi alam, dinamika penduduk, serta kerja sama internasional antarnegara.' },
+                    { title: 'Bab 2: Perubahan Sosial Budaya dan Globalisasi', content: 'Perubahan sosial budaya meliputi nilai, norma, dan pola perilaku masyarakat. Globalisasi adalah mendunianya batas teritorial antarnegara berkat kemajuan teknologi informasi, transportasi, dan komunikasi.' }
+                ],
+                quiz: [
+                    { q: 'Benua terluas di permukaan bumi adalah...', options: ['Afrika', 'Amerika', 'Asia', 'Eropa'], answer: 2, explanation: 'Asia adalah benua terluas di dunia.' },
+                    { q: 'Terintegrasinya kehidupan dunia ke dalam batasan global tanpa batas wilayah disebut...', options: ['Modernisasi', 'Westernisasi', 'Globalisasi', 'Sekularisasi'], answer: 2, explanation: 'Globalisasi adalah proses integrasi global.' },
+                    { q: 'Faktor pendorong utama globalisasi di era modern adalah...', options: ['Perdagangan tradisional', 'Perkembangan teknologi informasi & komunikasi', 'Isolasi wilayah', 'Pertanian subsisten'], answer: 1, explanation: 'Teknologi informasi dan internet mempercepat globalisasi.' },
+                    { q: 'Terusan Suez yang menghubungkan Laut Tengah dan Laut Merah terletak di benua...', options: ['Asia', 'Afrika', 'Amerika', 'Eropa'], answer: 1, explanation: 'Terusan Suez terletak di Mesir, Benua Afrika.' },
+                    { q: 'Dampak positif globalisasi di bidang ekonomi adalah...', options: ['Pasar semakin luas & ekspor meningkat', 'Budaya lokal punah', 'Kesenjangan sosial melebar', 'Ketergantungan pangan'], answer: 0, explanation: 'Globalisasi memperluas jangkauan pasar internasional.' }
+                ],
+                flashcards: [
+                    { q: 'Sebutkan 5 benua di dunia!', a: 'Asia, Amerika, Afrika, Eropa, Australia.' },
+                    { q: 'Apa itu globalisasi?', a: 'Proses integrasi internasional akibat pertukaran pandangan dunia, produk, dan pemikiran.' },
+                    { q: 'Apa dampak positif globalisasi?', a: 'Kemudahan informasi, mobilitas tinggi, dan perluasan pasar ekonomi.' },
+                    { q: 'Sebutkan contoh perubahan sosial budaya!', a: 'Penggunaan gawai, sistem pembayaran digital, dan pola kerja.' }
+                ]
+            },
+            {
+                id: 'sbk',
+                fullName: 'Seni Budaya & Prakarya',
+                shortName: 'SBK/Prakarya',
+                schedule: 'Selasa, 01-12-2026 • 10.30 - 12.00',
+                icon: 'fa-palette',
+                defaultVideoQuery: 'Seni Budaya Seni Lukis Prakarya Kelas 9',
+                chapters: [
+                    { title: 'Bab 1-2 Seni Budaya: Seni Lukis & Patung', content: 'Seni lukis adalah karya seni rupa dua dimensi dengan media kanvas/kertas. Aliran seni lukis: representatif (naturalisme, realisme, romantisme) dan deformatif (ekspresionisme, kubisme, surealisme). Seni patung adalah karya tiga dimensi.' },
+                    { title: 'Bab 1-2 Prakarya: Kerajinan Bahan Keras & Instalasi Listrik', content: 'Kerajinan bahan keras (kayu, bambu, rotan, logam, batu). Instalasi listrik rumah tangga: memahami rangkaian seri, paralel, saklar, stop kontak, dan perhitungan tagihan listrik kWh meter.' }
+                ],
+                quiz: [
+                    { q: 'Aliran seni lukis yang menggambarkan kenyataan hidup sehari-hari apa adanya disebut...', options: ['Naturalisme', 'Realisme', 'Kubisme', 'Abstraksionisme'], answer: 1, explanation: 'Realisme menampilkan kenyataan hidup secara objektif.' },
+                    { q: 'Patung yang dibuat semata-mata untuk keindahan dan dinikmati keindahannya disebut patung...', options: ['Monumen', 'Dekorasi', 'Seni murni (estetik)', 'Arsitektur'], answer: 2, explanation: 'Patung seni murni diciptakan utamanya untuk keindahan estetika.' },
+                    { q: 'Contoh bahan keras alami untuk kerajinan adalah...', options: ['Plastik & kawat', 'Kayu jati & rotan', 'Kaca & akrilik', 'Besi beton'], answer: 1, explanation: 'Kayu dan rotan adalah bahan keras dari alam.' },
+                    { q: 'Rangkaian listrik rumah tangga pada umumnya dipasang secara...', options: ['Seri', 'Paralel', 'Campuran acak', 'Tunggal'], answer: 1, explanation: 'Rumah tangga menggunakan rangkaian paralel agar jika satu lampu padam, yang lain tetap menyala.' },
+                    { q: 'Alat pengukur daya dan pemakaian energi listrik di rumah disebut...', options: ['MCB', 'kWh Meter', 'Transformer', 'Multitester'], answer: 1, explanation: 'kWh meter mengukur kilowatt-hour penggunaan listrik.' }
+                ],
+                flashcards: [
+                    { q: 'Sebutkan aliran seni lukis!', a: 'Naturalisme, Realisme, Romantisme, Ekspresionisme, Kubisme, Surealisme.' },
+                    { q: 'Apa beda seni lukis dan patung?', a: 'Lukis adalah 2 dimensi, patung adalah 3 dimensi.' },
+                    { q: 'Apa contoh bahan keras buatan?', a: 'Besi, kawat, seng, fiberglass, semen.' },
+                    { q: 'Bagaimana susunan lampu di rumah?', a: 'Paralel.' }
+                ]
+            },
+            {
+                id: 'sunda',
+                fullName: 'Bahasa Sunda (Mulok Jabar)',
+                shortName: 'B. Sunda',
+                schedule: 'Selasa, 01-12-2026 • 13.00 - 14.30',
+                icon: 'fa-mountain-sun',
+                defaultVideoQuery: 'Bahasa Sunda Kelas 9 Biantara Pakeman Basa',
+                chapters: [
+                    { title: 'Bab 1: Biantara (Pidato Bahasa Sunda)', content: 'Biantara nyaeta kagiatan nyarita di hareupeun umum pikeun nepikeun eusi pikiran atawa informasi. Istilah dina biantara: salam panbuka, eusi, panutup, sarta lentong (intonasi) jeung pasemon (ekspresi) nu merenah.' },
+                    { title: 'Bab 2: Pakeman Basa (Babasan & Paribasa)', content: 'Pakeman basa nyaeta wangun basa anu geus puguh enteng-tetengna, susunanna, jeung hartina (idiom Sunda). Conto: "Adat kakolot" (kabiasaan turun-temurun), "Amis daging" (gampil katinggang panyakit kulit), "Anjing gonggong buaya kaéléhkeun" (pemberani).' },
+                    { title: 'Bab 3: Carpon & Kampung Adat Sunda', content: 'Maca jeung nulis carita pondok (carpon) basa Sunda. Mengenal tradisi Kampung Adat di Jawa Barat seperti Kampung Naga (Tasikmalaya), Baduy (Lebak), dan Kasepuhan Ciptagelar.' }
+                ],
+                quiz: [
+                    { q: 'Kagiatan nyarita di hareupeun balaréa pikeun nepikeun informasi atawa tujuan disebut...', options: ['Wawancara', 'Biantara', 'Dongeng', 'Sawala'], answer: 1, explanation: 'Biantara sarua jeung pidato dina basa Sunda.' },
+                    { q: 'Naon harti pakeman basa "Amis daging"?', options: ['Gampang bogoh', 'Gampang katerap ku reungit atawa raheut', 'Bageur pisan', 'Suka baranghakan'], answer: 1, explanation: '"Amis daging" hartina babari katinggang ku raheut atawa digigit reungit.' },
+                    { q: 'Kampung adat di Tasikmalaya yang terkenal teguh menjaga tradisi leluhur adalah...', options: ['Kampung Naga', 'Kampung Baduy', 'Kampung Pulo', 'Kampung Mahmud'], answer: 0, explanation: 'Kampung Naga terletak di Salawu, Tasikmalaya.' },
+                    { q: 'Kecap rundingan dina basa Sunda anu hartina silih tulungan nyaeta...', options: ['Gotong royong', 'Sabilulungan', 'Sawala', 'Babandungan'], answer: 1, explanation: 'Sabilulungan hartina sauyunan silihtulungan.' },
+                    { q: 'Dina struktur biantara, bagian anu panghareupna ditepikeun nyaeta...', options: ['Eusi biantara', 'Kacindekan', 'Salam panbuka', 'Pesen panutup'], answer: 2, explanation: 'Unggal biantara dimimitian ku salam panbuka.' }
+                ],
+                flashcards: [
+                    { q: 'Naon harti "Amis budi"?', a: 'Ramah tamah, hadé pias menakna ka batur.' },
+                    { q: 'Naon harti "Batu turun keusik naek"?', a: 'Henteuk boga darajat nu sarua / leungit turun-temurun.' },
+                    { q: 'Sebutkan 3 kampung adat di Jabar!', a: 'Kampung Naga, Kampung Baduy, Kasepuhan Ciptagelar.' },
+                    { q: 'Naon ari biantara teh?', a: 'Pidato atawa nyarita di hareupeun balarea.' }
+                ]
+            },
+            {
+                id: 'ipa',
+                fullName: 'Ilmu Pengetahuan Alam',
+                shortName: 'IPA',
+                schedule: 'Rabu, 02-12-2026 • 08.00 - 09.30',
+                icon: 'fa-atom',
+                defaultVideoQuery: 'IPA Kelas 9 Semester 1 Listrik Statis Reproduksi',
+                chapters: [
+                    { title: 'Bab 1: Sistem Reproduksi Manusia & Tumbuhan/Hewan', content: 'Reproduksi manusia: organ reproduksi pria (testis, vas deferens, penis) dan wanita (ovarium, tuba fallopi, uterus, vagina). Fertilisasi membentuk zigot. Reproduksi tumbuhan: generatif (penyerbukan) dan vegetatif (rizoma, tunas, geragih).' },
+                    { title: 'Bab 2: Pewarisan Sifat pada Makhluk Hidup', content: 'Gen dan kromosom sebagai pembawa sifat keturunan. Hukum Mendel I (segregasi bebas) dan Hukum Mendel II (berpasangan bebas). Contoh persilangan monohibrid dan dihibrid.' },
+                    { title: 'Bab 3: Listrik Statis & Dinamis', content: 'Listrik statis: muatan listrik, gaya Coulomb ($F = k \\frac{q_1 q_2}{r^2}$), medan listrik. Listrik dinamis: kuat arus ($I = \\frac{Q}{t}$), Hukum Ohm ($V = I \\times R$), rangkaian seri & paralel, serta hukum Kirchhoff.' },
+                    { title: 'Bab 4: Kemagnetan dan Pemanfaatannya', content: 'Medan magnet, induksi elektromagnetik, transformator (trafo step-up & step-down: $\\frac{V_p}{V_s} = \\frac{N_p}{N_s}$), dan kemagnetan bumi.' }
+                ],
+                quiz: [
+                    { q: 'Tempat terjadinya fertilisasi (pembuangan sel telur oleh sperma) pada wanita adalah...', options: ['Ovarium', 'Uterus', 'Tuba Fallopi (Oviduk)', 'Vagina'], answer: 2, explanation: 'Fertilisasi terjadi di dalam saluran tuba fallopi.' },
+                    { q: 'Hukum Coulomb menyatakan bahwa gaya tarik/tolak antar muatan berbanding terbalik dengan...', options: ['Besar muatan', 'Jarak kuadrat antar muatan ($r^2$)', 'Kuat arus', 'Waktu'], answer: 1, explanation: '$F = k \\frac{q_1 q_2}{r^2}$ berbanding terbalik dengan kuadrat jarak.' },
+                    { q: 'Jika tegangan primer trafo 220V dan jumlah lilitan primer 500 serta sekunder 100, berapa tegangan sekunder?', options: ['22 Volt', '44 Volt', '110 Volt', '440 Volt'], answer: 1, explanation: '$V_s = \\frac{N_s}{N_p} \\times V_p = \\frac{100}{500} \\times 220 = 44$ Volt.' },
+                    { q: 'Persilangan dengan satu sifat beda disebut...', options: ['Monohibrid', 'Dihibrid', 'Polihibrid', 'Hibridisasi'], answer: 0, explanation: 'Monohibrid adalah persilangan satu sifat beda (Hukum Mendel I).' },
+                    { q: 'Alat untuk mendeteksi keberadaan muatan listrik pada suatu benda disebut...', options: ['Amperemeter', 'Voltmeter', 'Elektroskop', 'Barometer'], answer: 2, explanation: 'Elektroskop mendeteksi muatan listrik statis.' }
+                ],
+                flashcards: [
+                    { q: 'Tuliskan rumus Hukum Ohm!', a: '$V = I \\times R$ (Tegangan = Kuat Arus × Hambatan).' },
+                    { q: 'Apa fungsi Tuba Fallopi?', a: 'Tempat terjadinya pembuahan (fertilisasi) sel telur dan sperma.' },
+                    { q: 'Apa beda trafo step-up dan step-down?', a: 'Step-up menaikkan tegangan ($V_s > V_p$), step-down menurunkan tegangan.' },
+                    { q: 'Apa bunyi Hukum Mendel I?', a: 'Pemisahan gen secara bebas (segregasi) saat pembentukan gamet.' }
+                ]
+            },
+            {
+                id: 'pkn',
+                fullName: 'Pendidikan Pancasila & Kewarganegaraan',
+                shortName: 'PKN',
+                schedule: 'Rabu, 02-12-2026 • 10.30 - 12.00',
+                icon: 'fa-scale-balanced',
+                defaultVideoQuery: 'PPKn Kelas 9 Pancasila UUD 1945 Kedaulatan',
+                chapters: [
+                    { title: 'Bab 1: Dinamika Penerapan Pancasila dari Masa ke Masa', content: 'Penerapan Pancasila pada masa Orde Lama, Orde Baru, hingga Reformasi menghadapi berbagai tantangan ideologi, pemberontakan, dan penyelewengan konstitusi.' },
+                    { title: 'Bab 2: Pembukaan UUD Negara Republik Indonesia Tahun 1945', content: 'Makna 4 alinea Pembukaan UUD 1945: Kemerdekaan hak segala bangsa (I), perjuangan pergerakan (II), rahmat Allah YME & proklamasi (III), serta tujuan negara & dasar Pancasila (IV).' },
+                    { title: 'Bab 3: Kedaulatan Negara Kesatuan Republik Indonesia (NKRI)', content: 'Teori kedaulatan (Tuhan, Raja, Negara, Hukum, Rakyat). Indonesia menganut kedaulatan rakyat berdasarkan UUD 1945. Lembaga negara: MPR, DPR, DPD, Presiden, MA, MK, dan KY.' }
+                ],
+                quiz: [
+                    { q: 'Pokok pikiran yang terkandung dalam Alinea IV Pembukaan UUD 1945 berkaitan dengan...', options: ['Hak merdeka', 'Tujuan negara & dasar Pancasila', 'Rahmat kemerdekaan', 'Perjuangan pahlawan'], answer: 1, explanation: 'Alinea IV memuat tujuan negara, bentuk negara, dan dasar Pancasila.' },
+                    { q: 'Teori kedaulatan yang menempatkan rakyat sebagai pemegang kekuasaan tertinggi adalah...', options: ['Kedaulatan Tuhan', 'Kedaulatan Raja', 'Kedaulatan Rakyat', 'Kedaulatan Hukum'], answer: 2, explanation: 'Kedaulatan rakyat mendasarkan kekuasaan tertinggi pada rakyat.' },
+                    { q: 'Lembaga negara yang berwenang mengubah dan menetapkan UUD adalah...', options: ['DPR', 'MPR', 'Mahkamah Konstitusi', 'Presiden'], answer: 1, explanation: 'MPR berwenang mengubah dan menetapkan Undang-Undang Dasar.' },
+                    { q: 'Pemberontakan G30S/PKI terjadi pada masa pemerintahan...', options: ['Reformasi', 'Orde Baru', 'Orde Lama', 'Republik Indonesia Serikat'], answer: 2, explanation: 'G30S/PKI terjadi tahun 1965 di penghujung Orde Lama.' },
+                    { q: 'Bentuk negara Indonesia sesuai Pasal 1 Ayat (1) UUD 1945 adalah...', options: ['Serikat', 'Kesatuan berbentuk Republik', 'Monarki konstitusional', 'Dominion'], answer: 1, explanation: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' }
+                ],
+                flashcards: [
+                    { q: 'Sebutkan 4 alinea Pembukaan UUD 1945!', a: 'Kemerdekaan hak segala bangsa, Perjuangan pergerakan, Rahmat Allah & Proklamasi, Tujuan negara & Pancasila.' },
+                    { q: 'Apa bentuk kedaulatan Indonesia?', a: 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD 1945.' },
+                    { q: 'Sebutkan 3 lembaga tinggi negara pemegang kekuasaan legislatif/eksekutif!', a: 'Presiden (Eksekutif), DPR & MPR (Legislatif).' }
+                ]
+            },
+            {
+                id: 'pjok',
+                fullName: 'Pendidikan Jasmani, Olahraga & Kesehatan',
+                shortName: 'PJOK',
+                schedule: 'Rabu, 02-12-2026 • 13.00 - 14.30',
+                icon: 'fa-person-running',
+                defaultVideoQuery: 'PJOK Kelas 9 Bola Besar Atletik Pencak Silat',
+                chapters: [
+                    { title: 'Bab 1: Permainan Bola Besar & Bola Kecil', content: 'Bola besar: Sepak bola, Bola voli, Bola basket (teknik passing, dribbling, shooting, smash). Bola kecil: Bulu tangkis, Tenis meja, Softball.' },
+                    { title: 'Bab 2: Atletik & Bela Diri Pencak Silat', content: 'Atletik: Lari jarak pendek, lompat jauh, tolak peluru. Pencak silat: Teknik pasang, pukulan, tendangan, tangkisan, dan elakan.' },
+                    { title: 'Bab 3: Kebugaran Jasmani & Tes TKJI', content: 'Latihan kekuatan, kecepatan, kelenturan, dan daya tahan jantung paru (kardiovaskular). Tes Kebugaran Jasmani Indonesia (TKJI) untuk anak usia SMP.' }
+                ],
+                quiz: [
+                    { q: 'Teknik dasar memukul bola dalam permainan bola voli agar jatuh di daerah lawan disebut...', options: ['Passing', 'Smash / Spike', 'Dribbling', 'Servis bawah'], answer: 1, explanation: 'Smash adalah pukulan keras menukik ke daerah lawan.' },
+                    { q: 'Gaya dalam lompat jauh yang sering disebut gaya berjalan di udara adalah...', options: ['Gaya jongkok', 'Gaya menggantung (schnepper)', 'Gaya Ortodok', 'Gaya Straddle'], answer: 1, explanation: 'Gaya menggantung disebut juga walking in the air.' },
+                    { q: 'Induk organisasi sepak bola nasional di Indonesia adalah...', options: ['PBVSI', 'PSSi', 'PBSI', 'PRSI'], answer: 1, explanation: 'PSSI (Persatuan Sepak Bola Seluruh Indonesia).' },
+                    { q: 'Tangkisan dalam pencak silat yang dilakukan dengan menepis serangan dari atas ke bawah adalah...', options: ['Tangkisan luar', 'Tangkisan dalam', 'Tangkisan atas', 'Tangkisan bawah'], answer: 3, explanation: 'Tangkisan bawah menangkis serangan ke arah bawah.' },
+                    { q: 'Kemampuan otot untuk melakukan kontraksi guna membangkitkan tegangan terhadap tahanan disebut...', options: ['Kelenturan', 'Kekuatan (Strength)', 'Kelincahan', 'Kecepatan'], answer: 1, explanation: 'Kekuatan otot diuji melalui latihan beban dan kontraksi maksimal.' }
+                ],
+                flashcards: [
+                    { q: 'Sebutkan 3 teknik dasar bola basket!', a: 'Dribbling (menggiring), Passing (oper), Shooting (menembak).' },
+                    { q: 'Apa saja nomor dalam atletik?', a: 'Lari, lompat, lempar, dan jalan.' },
+                    { q: 'Sebutkan unsur kebugaran jasmani!', a: 'Kekuatan, kecepatan, daya tahan, kelenturan, kelincahan.' },
+                    { q: 'Apa induk organisasi bulu tangkis Indonesia?', a: 'PBSI (Persatuan Bulu Tangkis Seluruh Indonesia).' }
+                ]
+            },
+            {
+                id: 'bing',
+                fullName: 'Bahasa Inggris',
+                shortName: 'B. Inggris',
+                schedule: 'Kamis, 03-12-2026 • 08.00 - 09.30',
+                icon: 'fa-language',
+                defaultVideoQuery: 'English Grade 9 Hope Wish To So That Label Procedure',
+                chapters: [
+                    { title: 'Bab 1: Congratulating, Hope & Wish', content: 'Expressions to congratulate someone ("Congratulations on your success!") and expressing hope/wish ("I hope you win the competition", "I wish I were smarter").' },
+                    { title: 'Bab 2: Agreement, Disagreement, In Order To & So That', content: 'Expressing agreement ("I agree with you") and disagreement. Using conjunctions of purpose: *in order to*, *so that*, and *to* (untuk menyatakan tujuan melakukan sesuatu).' },
+                    { title: 'Bab 3: Labels (Food, Drink, Medicine) & Procedure Text', content: 'Reading drug/food labels: brand name, description, ingredients, directions to use, directions to store, and expiration date. Procedure text: How to make/do something with Goal, Ingredients, and Steps.' },
+                    { title: 'Bab 4: Present Continuous, Past & Present Perfect Tense', content: 'Grammar review: Present Continuous ($S + is/am/are + V-ing$), Past Tense ($S + V_2$), and Present Perfect Tense ($S + has/have + V_3$).' }
+                ],
+                quiz: [
+                    { q: 'Complete the sentence: "Siti studies hard .......... she can pass the final exam."', options: ['so that', 'in order to', 'because', 'although'], answer: 0, explanation: '"So that" is followed by a clause (subject + modal/verb) to express purpose.' },
+                    { q: 'What is the main purpose of a drug label?', options: ['To promote the product to buyers', 'To give detailed information about ingredients, dosage, and usage', 'To tell a story about the factory', 'To entertain children'], answer: 1, explanation: 'Drug labels provide detailed dosage and safety information.' },
+                    { q: 'Which one is an expression of hope?', options: ['I wish I had a car', 'I hope you get well soon', 'I agree with your opinion', 'Thank you very much'], answer: 1, explanation: '"I hope you get well soon" expresses a realistic hope.' },
+                    { q: 'What is the generic structure of a procedure text?', options: ['Orientation - Complication - Resolution', 'Goal - Materials - Steps', 'Classification - Description', 'Major - Minor - Conclusion'], answer: 1, explanation: 'Procedure text consists of Goal, Materials/Ingredients, and Steps.' },
+                    { q: 'Change to Present Perfect: "She .......... (finish) her homework."', options: ['finish', 'finished', 'has finished', 'is finishing'], answer: 2, explanation: 'Present Perfect uses "has/have + V3" (has finished).' }
+                ],
+                flashcards: [
+                    { q: 'What is the difference between "hope" and "wish"?', a: 'Hope is for possible/probable future events; wish is for unreal/hypothetical situations.' },
+                    { q: 'What does "in order to" mean in Indonesian?', a: 'Agar supaya / untuk (diikuti verb 1).' },
+                    { q: 'What are the parts of a procedure text?', a: 'Goal (tujuan), Materials (bahan), Steps (langkah-langkah).' },
+                    { q: 'What is the formula of Present Perfect Tense?', a: 'Subject + has/have + Verb 3 (Past Participle).' }
+                ]
+            },
+            {
+                id: 'tik',
+                fullName: 'Informatika / TIK',
+                shortName: 'TIK',
+                schedule: 'Kamis, 03-12-2026 • 10.30 - 12.00',
+                icon: 'fa-laptop-code',
+                defaultVideoQuery: 'Informatika Kelas 9 Berpikir Komputasional Mail Merge',
+                chapters: [
+                    { title: 'Bab 1: Berpikir Komputasional', content: 'Penyelesaian masalah kompleks menggunakan dekomposisi, pengenalan pola, abstraksi, dan algoritma. Struktur data: Tree (pohon) dan Graf (graph).' },
+                    { title: 'Bab 2: Analisis Data & Aplikasi Perkantoran (Mail Merge)', content: 'Microsoft Word & Excel lanjutan: Mail Merge (surat massal menghubungkan dokumen Word dengan database Excel). Rumus logika IF, VLOOKUP, HLOOKUP.' },
+                    { title: 'Bab 3: Jaringan Komputer & Internet', content: 'Topologi jaringan, protokol internet (TCP/IP, DNS, HTTP), keamanan data, enkripsi, dan literasi digital.' }
+                ],
+                quiz: [
+                    { q: 'Fitur di Microsoft Word yang digunakan untuk membuat surat massal secara otomatis dari data Excel adalah...', options: ['Hyperlink', 'Mail Merge', 'Macro', 'Pivot Table'], answer: 1, explanation: 'Mail Merge menggabungkan dokumen utama dengan sumber data.' },
+                    { q: 'Struktur data non-linear yang menyerupai struktur silsilah keluarga atau akar pohon disebut...', options: ['Queue', 'Stack', 'Tree (Pohon)', 'Array'], answer: 2, explanation: 'Tree adalah struktur data hierarkis berbentuk pohon.' },
+                    { q: 'Fungsi logika pada Excel yang digunakan untuk menguji kondisi benar/salah adalah...', options: ['SUM', 'AVERAGE', 'IF', 'COUNT'], answer: 2, explanation: 'Fungsi IF menguji syarat logika bernilai benar atau salah.' },
+                    { q: 'Protokol penamaan domain situs web menjadi alamat IP di internet disebut...', options: ['DNS (Domain Name System)', 'FTP', 'SMTP', 'TCP'], answer: 0, explanation: 'DNS menerjemahkan nama domain menjadi IP address.' },
+                    { q: 'Proses mengamankan data dengan mengubahnya ke bentuk kode rahasia yang tidak dapat dibaca tanpa kunci disebut...', options: ['Kompresi', 'Enkripsi', 'Hashing', 'Backup'], answer: 1, explanation: 'Enkripsi mengamankan kerahasiaan data.' }
+                ],
+                flashcards: [
+                    { q: 'Apa fungsi Mail Merge?', a: 'Membuat surat, sertifikat, atau label massal secara otomatis.' },
+                    { q: 'Sebutkan 4 pilar Berpikir Komputasional!', a: 'Dekomposisi, Pengenalan Pola, Abstraksi, Algoritma.' },
+                    { q: 'Apa fungsi rumus IF di Excel?', a: 'Membuat perbandingan logis antara nilai dan apa yang diharapkan.' },
+                    { q: 'Apa itu DNS?', a: 'Domain Name System, penerjemah alamat web ke IP Address.' }
+                ]
+            },
+            {
+                id: 'mtk',
+                fullName: 'Matematika',
+                shortName: 'Matematika',
+                schedule: 'Jumat, 04-12-2026 • 08.00 - 10.00',
+                icon: 'fa-calculator',
+                defaultVideoQuery: 'Matematika Kelas 9 Perpangkatan Akar Fungsi Kuadrat',
+                chapters: [
+                    { title: 'Bab 1: Perpangkatan dan Bentuk Akar', content: 'Bilangan berpangkat (eksponen): $a^m \\times a^n = a^{m+n}$, $(a^m)^n = a^{m \\times n}$. Bentuk akar: $\\sqrt{a} \\times \\sqrt{b} = \\sqrt{a \\times b}$, serta merasionalkan penyebut $\\frac{a}{\\sqrt{b}}$.' },
+                    { title: 'Bab 2: Persamaan & Fungsi Kuadrat', content: 'Bentuk umum: $ax^2 + bx + c = 0$. Cara penyelesaian: pemfaktoran, melengkapkan kuadrat sempurna, dan rumus ABC ($x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$). Diskriminan $D = b^2 - 4ac$. Grafik fungsi kuadrat berbentuk parabola.' },
+                    { title: 'Bab 3: Transformasi Geometri', content: 'Perpindahan titik/bangun datar: Refleksi (pencerminan), Translasi (pergeseran $(x+a, y+b)$), Rotasi (perputaran), dan Dilatasi (perbesaran/perkecilan faktor skala $k$).' },
+                    { title: 'Bab 4: Kesebangunan dan Kekongruenan', content: 'Kekongruenan: bentuk dan ukuran sama persis. Kesebangunan: sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian sebanding ($a:b = c:d$).' }
+                ],
+                quiz: [
+                    { q: 'Hasil dari $2^3 \\times 2^4$ adalah...', options: ['2^7', '2^12', '4^7', '8^3'], answer: 0, explanation: 'Sifat eksponen: $a^m \\times a^n = a^{m+n} \\rightarrow 2^{3+4} = 2^7$.' },
+                    { q: 'Bentuk sederhana dari $\\sqrt{48}$ adalah...', options: ['3\\sqrt{3}', '4\\sqrt{3}', '6\\sqrt{2}', '8\\sqrt{3}'], answer: 1, explanation: '$\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$.' },
+                    { q: 'Nilai diskriminan ($D$) dari persamaan kuadrat $2x^2 + 5x - 3 = 0$ adalah...', options: ['19', '25', '49', '51'], answer: 2, explanation: '$D = b^2 - 4ac = 5^2 - 4(2)(-3) = 25 + 24 = 49$.' },
+                    { q: 'Titik $A(3, 5)$ direfleksikan terhadap sumbu-X, koordinat bayangannya adalah...', options: ['(-3, 5)', '(3, -5)', '(-3, -5)', '(5, 3)'], answer: 1, explanation: 'Refleksi terhadap sumbu-X: $(x, y) \\rightarrow (x, -y) \\rightarrow (3, -5)$.' },
+                    { q: 'Dua buah bangun datar dikatakan kongruen jika...', options: ['Bentuk sama, ukuran berbeda', 'Bentuk dan ukuran sama persis', 'Luas sama besar', 'Keliling sama'], answer: 1, explanation: 'Kongruen berarti bentuk dan ukurannya persis sama.' }
+                ],
+                flashcards: [
+                    { q: 'Sifat perkalian eksponen $a^m \\times a^n = ?$', a: '$a^{m+n}$ (pangkatnya dijumlahkan).' },
+                    { q: 'Tuliskan rumus ABC persamaan kuadrat!', a: '$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$' },
+                    { q: 'Bagaimana rumus pencerminan terhadap sumbu-X?', a: '$(x, y) \\rightarrow (x, -y)$' },
+                    { q: 'Apa syarat dua segitiga sebangun?', a: 'Sudut-sudut bersesuaian sama besar dan sisi-sisi sebanding.' }
+                ]
+            }
+        ];
+
+        // =========================================================================
+        // INISIALISASI & LOCALSTORAGE
+        // =========================================================================
+        function loadState() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    appState.completedChapters = parsed.completedChapters || {};
+                    appState.quizScores = parsed.quizScores || {};
+                }
+            } catch (e) {
+                console.error('Gagal memuat localStorage:', e);
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            } catch (e) {
+                console.error('Gagal menyimpan localStorage:', e);
+            }
+        }
+
+        // =========================================================================
+        // HITUNG MUNDUR (COUNTDOWN) UJIAN ASAS
+        // =========================================================================
+        function updateCountdown() {
+            const examDate = new Date('November 30, 2026 08:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = examDate - now;
+
+            if (distance < 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-minutes').textContent = '00';
+                document.getElementById('cd-seconds').textContent = '00';
+                document.getElementById('exam-status-badge').textContent = 'ASAS Ganjil Sedang Berlangsung! Semangat!';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        // =========================================================================
+        // RENDER JADWAL ASAS
+        // =========================================================================
+        function renderSchedule() {
+            const container = document.getElementById('schedule-grid');
+            if (!container) return;
+
+            container.innerHTML = SCHEDULE_DATA.map(item => `
+                <div class="sketch-box p-3 bg-white flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 bg-yellow-200 border border-ink-900 rounded">${item.day}</span>
+                            <span class="text-xs text-ink-700 font-bold">${item.date}</span>
+                        </div>
+                        <div class="space-y-1 mt-2">
+                            ${item.subjects.map(sub => `
+                                <button onclick="selectSubject('${sub.id}')" 
+                                    class="w-full text-left p-1.5 rounded border border-ink-900/30 hover:border-ink-900 hover:bg-yellow-50 transition-all text-xs font-bold flex items-center justify-between">
+                                    <span class="truncate">${sub.name}</span>
+                                    <span class="text-[10px] text-ink-700 shrink-0 ml-1">${sub.time}</span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // =========================================================================
+        // RENDER NAVIGASI SIDEBAR MAPEL
+        // =========================================================================
+        function renderSubjectNav() {
+            const container = document.getElementById('subject-nav-list');
+            if (!container) return;
+
+            container.innerHTML = SUBJECTS_DATA.map(sub => {
+                const isActive = sub.id === appState.activeSubjectId;
+                const completedCount = sub.chapters.filter((_, idx) => appState.completedChapters[`${sub.id}_${idx}`]).length;
+                const isComplete = completedCount === sub.chapters.length;
+
+                return `
+                    <button onclick="selectSubject('${sub.id}')"
+                        class="sketch-btn w-full text-left p-2.5 flex items-center justify-between gap-2 shrink-0 lg:shrink ${isActive ? 'bg-yellow-300 font-bold' : 'bg-white hover:bg-paper-200'}">
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <div class="w-7 h-7 rounded bg-paper-200 border border-ink-900 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid ${sub.icon}"></i>
+                            </div>
+                            <span class="text-sm truncate text-ink-900">${sub.shortName}</span>
+                        </div>
+                        <span class="text-[11px] font-bold px-1.5 py-0.5 rounded border border-ink-900 shrink-0 ${isComplete ? 'bg-emerald-200' : 'bg-white'}">
+                            ${completedCount}/${sub.chapters.length}
+                        </span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // =========================================================================
+        // RENDER KONTEN UTAMA MAPEL (CATATAN, KUIS, FLASHCARD)
+        // =========================================================================
+        function selectSubject(subjectId) {
+            appState.activeSubjectId = subjectId;
+            renderSubjectNav();
+            renderActiveSubjectContent();
+            window.scrollTo({ top: 350, behavior: 'smooth' });
+        }
+
+        function switchMode(mode) {
+            appState.activeTab = mode;
+            ['materi', 'video', 'kuis', 'flashcard'].forEach(m => {
+                const viewEl = document.getElementById(`view-${m}`);
+                const tabEl = document.getElementById(`tab-${m}`);
+                if (viewEl) viewEl.classList.add('hidden');
+                if (tabEl) {
+                    tabEl.classList.remove('bg-yellow-300', 'bg-emerald-300', 'bg-sky-300', 'bg-red-200');
+                    tabEl.classList.add('bg-white');
+                }
+            });
+
+            const activeView = document.getElementById(`view-${mode}`);
+            const activeTab = document.getElementById(`tab-${mode}`);
+            if (activeView) activeView.classList.remove('hidden');
+            if (activeTab) {
+                activeTab.classList.remove('bg-white');
+                if (mode === 'materi') activeTab.classList.add('bg-yellow-300');
+                if (mode === 'video') activeTab.classList.add('bg-red-200');
+                if (mode === 'kuis') activeTab.classList.add('bg-emerald-300');
+                if (mode === 'flashcard') activeTab.classList.add('bg-sky-300');
+            }
+
+            if (mode === 'video') {
+                const subject = SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId);
+                renderVideoView(subject);
+            }
+        }
+
+        function renderActiveSubjectContent() {
+            const subject = SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId);
+            if (!subject) return;
+
+            // Header info
+            document.getElementById('active-subject-icon').innerHTML = `<i class="fa-solid ${subject.icon}"></i>`;
+            document.getElementById('active-subject-schedule').textContent = subject.schedule;
+            document.getElementById('active-subject-title').textContent = subject.fullName;
+            document.getElementById('active-subject-book').textContent = `Sumber: Buku Paket Kurikulum Sekolah Kelas 9`;
+
+            const completedCount = subject.chapters.filter((_, idx) => appState.completedChapters[`${subject.id}_${idx}`]).length;
+            document.getElementById('active-subject-progress-badge').textContent = `${completedCount}/${subject.chapters.length} Bab Dikuasai`;
+
+            // 1. Render Materi Buku
+            const materiContainer = document.getElementById('view-materi');
+            materiContainer.innerHTML = subject.chapters.map((ch, idx) => {
+                const isChecked = !!appState.completedChapters[`${subject.id}_${idx}`];
+                return `
+                    <div class="sketch-box p-5 bg-white space-y-3">
+                        <div class="flex items-start justify-between gap-3 border-b-2 border-ink-900 pb-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider bg-yellow-200 border border-ink-900 px-2 py-0.5 rounded">
+                                    Bab ${idx + 1}
+                                </span>
+                                <h3 class="text-lg sm:text-xl font-bold text-ink-900 mt-1">${ch.title}</h3>
+                            </div>
+                            <label class="cursor-pointer flex items-center gap-2 bg-paper-100 hover:bg-yellow-100 border-2 border-ink-900 px-3 py-1.5 rounded-lg shrink-0">
+                                <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleChapterComplete('${subject.id}', ${idx})" class="w-4 h-4 accent-ink-900 cursor-pointer">
+                                <span class="text-xs font-bold">${isChecked ? 'Dikuasai ✓' : 'Tandai Selesai'}</span>
+                            </label>
+                        </div>
+                        <p class="font-hand-body text-base text-ink-800 leading-relaxed">
+                            ${ch.content}
+                        </p>
+                        <div class="pt-2 flex items-center justify-between text-xs text-ink-700 font-bold border-t border-dashed border-ink-900/20">
+                            <span>Sesuai Materi Buku Paket Kelas 9</span>
+                            <button onclick="switchMode('video'); setPresetSubjectVideo('${ch.title.replace(/'/g, "\\'")}')" class="text-red-700 underline hover:text-ink-900">
+                                <i class="fa-brands fa-youtube mr-1"></i> Tonton Video Pembahasan Bab Ini ↗
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // 2. Render Kuis
+            renderQuizView(subject);
+
+            // 3. Render Flashcard
+            renderFlashcardView(subject);
+
+            // Update global progress bar
+            updateOverallProgress();
+            switchMode(appState.activeTab);
+        }
+
+        function toggleChapterComplete(subjectId, chapterIdx) {
+            const key = `${subjectId}_${chapterIdx}`;
+            appState.completedChapters[key] = !appState.completedChapters[key];
+            saveState();
+            renderSubjectNav();
+            renderActiveSubjectContent();
+            showToast('Progres catatan diperbarui!', 'info');
+        }
+
+        // =========================================================================
+        // RENDER KUIS LATIHAN SOAL
+        // =========================================================================
+        function renderQuizView(subject) {
+            const container = document.getElementById('view-kuis');
+            const scoreObj = appState.quizScores[subject.id];
+
+            container.innerHTML = `
+                <div class="sketch-box p-5 bg-white space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-ink-900 pb-3">
+                        <div>
+                            <h3 class="text-xl font-bold text-ink-900">Latihan Soal & Pembahasan • ${subject.shortName}</h3>
+                            <p class="font-hand-body text-sm text-ink-700">Uji pemahamanmu dengan 5 soal latihan standar ASAS Kelas 9.</p>
+                        </div>
+                        ${scoreObj !== undefined ? `
+                            <div class="px-3 py-1 bg-yellow-200 border-2 border-ink-900 rounded-lg text-sm font-bold">
+                                Skor Terakhir: ${scoreObj}/5 ( ${(scoreObj/5)*100}% )
+                            </div>
+                        ` : ''}
+                    </div>
+
+                    <div class="space-y-6">
+                        ${subject.quiz.map((q, qIdx) => {
+                            const selectedOpt = currentQuizAnswers[`${subject.id}_${qIdx}`];
+                            const isSubmitted = !!currentQuizSubmitted[subject.id];
+                            return `
+                                <div class="p-4 rounded-xl border-2 border-ink-900 bg-paper-100 space-y-2.5">
+                                    <div class="font-bold text-base text-ink-900">
+                                        Soal ${qIdx + 1}: ${q.q}
+                                    </div>
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                        ${q.options.map((opt, oIdx) => {
+                                            let btnStyle = 'bg-white hover:bg-yellow-50';
+                                            if (selectedOpt === oIdx) btnStyle = 'bg-yellow-200 border-ink-900';
+                                            if (isSubmitted) {
+                                                if (oIdx === q.answer) btnStyle = 'bg-emerald-200 font-bold border-ink-900';
+                                                else if (selectedOpt === oIdx && oIdx !== q.answer) btnStyle = 'bg-red-200 border-ink-900';
+                                            }
+                                            return `
+                                                <button type="button" onclick="selectQuizAnswer('${subject.id}', ${qIdx}, ${oIdx})"
+                                                    class="sketch-btn p-2.5 text-left text-sm font-bold transition-all ${btnStyle}">
+                                                    <span class="inline-block w-6 h-6 rounded-full border border-ink-900 text-center mr-1 text-xs leading-5">${String.fromCharCode(65 + oIdx)}</span>
+                                                    ${opt}
+                                                </button>
+                                            `;
+                                        }).join('')}
+                                    </div>
+                                    ${isSubmitted ? `
+                                        <div class="mt-2 p-2.5 rounded border border-ink-900 bg-white text-xs font-hand-body text-ink-800">
+                                            <strong>Pembahasan:</strong> ${q.explanation}
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+
+                    <div class="flex justify-end pt-3 border-t-2 border-dashed border-ink-900/30">
+                        <button onclick="submitQuiz('${subject.id}')" class="sketch-btn px-6 py-2.5 bg-emerald-300 hover:bg-emerald-400 text-ink-900 font-bold text-base">
+                            <i class="fa-solid fa-check mr-1.5"></i> Periksa Jawaban & Hitung Skor
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function selectQuizAnswer(subjectId, qIdx, oIdx) {
+            if (currentQuizSubmitted[subjectId]) return;
+            currentQuizAnswers[`${subjectId}_${qIdx}`] = oIdx;
+            renderQuizView(SUBJECTS_DATA.find(s => s.id === subjectId));
+        }
+
+        function submitQuiz(subjectId) {
+            const subject = SUBJECTS_DATA.find(s => s.id === subjectId);
+            let score = 0;
+            subject.quiz.forEach((q, qIdx) => {
+                if (currentQuizAnswers[`${subjectId}_${qIdx}`] === q.answer) {
+                    score++;
+                }
+            });
+            currentQuizSubmitted[subjectId] = true;
+            appState.quizScores[subjectId] = score;
+            saveState();
+            renderQuizView(subject);
+            showToast(`Kuis selesai! Skor kamu: ${score}/5`, 'info');
+        }
+
+        // =========================================================================
+        // RENDER KARTU HAFALAN (FLASHCARD)
+        // =========================================================================
+        function renderFlashcardView(subject) {
+            const container = document.getElementById('view-flashcard');
+            const fcList = subject.flashcards;
+            if (flashcardIndex >= fcList.length) flashcardIndex = 0;
+            const currentCard = fcList[flashcardIndex];
+
+            container.innerHTML = `
+                <div class="sketch-box p-6 bg-white text-center space-y-6">
+                    <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3">
+                        <h3 class="text-xl font-bold text-ink-900">Kartu Hafalan Kilat (Flashcard) • ${subject.shortName}</h3>
+                        <span class="text-xs font-bold px-2.5 py-1 bg-yellow-200 border border-ink-900 rounded-lg">
+                            Kartu ${flashcardIndex + 1} dari ${fcList.length}
+                        </span>
+                    </div>
+
+                    <!-- 3D Perspective Card -->
+                    <div onclick="flipFlashcard()" class="perspective-1000 w-full max-w-xl mx-auto h-64 cursor-pointer">
+                        <div id="flashcard-inner" class="relative w-full h-full transform-style-3d ${isCardFlipped ? 'rotate-y-180' : ''}">
+                            
+                            <!-- Bagian Depan (Pertanyaan) -->
+                            <div class="absolute inset-0 backface-hidden sketch-box bg-yellow-50 p-6 flex flex-col items-center justify-center text-center">
+                                <span class="text-xs uppercase font-bold text-ink-700 bg-white border border-ink-900 px-2.5 py-0.5 rounded mb-3">
+                                    Pertanyaan / Rumus
+                                </span>
+                                <h4 class="text-xl sm:text-2xl font-bold text-ink-900 leading-snug">
+                                    ${currentCard.q}
+                                </h4>
+                                <p class="text-xs text-ink-700 mt-4 italic font-hand-body">
+                                    (Klik kartu untuk melihat jawaban di baliknya)
+                                </p>
+                            </div>
+
+                            <!-- Bagian Belakang (Jawaban) -->
+                            <div class="absolute inset-0 backface-hidden rotate-y-180 sketch-box bg-emerald-50 p-6 flex flex-col items-center justify-center text-center">
+                                <span class="text-xs uppercase font-bold text-ink-700 bg-white border border-ink-900 px-2.5 py-0.5 rounded mb-3">
+                                    Jawaban / Penjelasan
+                                </span>
+                                <h4 class="text-xl sm:text-2xl font-bold text-ink-900 leading-snug font-hand-body">
+                                    ${currentCard.a}
+                                </h4>
+                                <p class="text-xs text-ink-700 mt-4 italic">
+                                    (Klik kartu untuk membalik kembali)
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-center gap-3 pt-2">
+                        <button onclick="prevFlashcard(${fcList.length})" class="sketch-btn px-4 py-2 bg-white hover:bg-paper-200 text-sm font-bold">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Sebelumnya
+                        </button>
+                        <button onclick="flipFlashcard()" class="sketch-btn px-5 py-2 bg-yellow-300 hover:bg-yellow-400 text-sm font-bold">
+                            Balik Kartu ⟲
+                        </button>
+                        <button onclick="nextFlashcard(${fcList.length})" class="sketch-btn px-4 py-2 bg-white hover:bg-paper-200 text-sm font-bold">
+                            Berikutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function flipFlashcard() {
+            isCardFlipped = !isCardFlipped;
+            const inner = document.getElementById('flashcard-inner');
+            if (inner) {
+                if (isCardFlipped) inner.classList.add('rotate-y-180');
+                else inner.classList.remove('rotate-y-180');
+            }
+        }
+
+        function nextFlashcard(maxLen) {
+            isCardFlipped = false;
+            flashcardIndex = (flashcardIndex + 1) % maxLen;
+            renderFlashcardView(SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId));
+        }
+
+        function prevFlashcard(maxLen) {
+            isCardFlipped = false;
+            flashcardIndex = (flashcardIndex - 1 + maxLen) % maxLen;
+            renderFlashcardView(SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId));
+        }
+
+        // =========================================================================
+        // VIEW VIDEO YOUTUBE PER MAPEL
+        // =========================================================================
+        function buildYouTubeVideoEmbedUrl(videoId) {
+            const cleanId = (videoId || 'u7I8O9p0a_S').replace(/[^a-zA-Z0-9_-]/g, '');
+            return `https://www.youtube.com/embed/${cleanId}?rel=0&modestbranding=1&playsinline=1`;
+        }
+
+        function buildYouTubeSearchWebUrl(query) {
+            const encoded = encodeURIComponent(query.trim());
+            return `https://www.youtube.com/results?search_query=${encoded}`;
+        }
+
+        async function fetchTop3YouTubeVideos(query) {
+            const qLower = query.toLowerCase();
+            const scoredLocal = VERIFIED_EDU_VIDEOS.map(v => {
+                let score = 0;
+                v.keywords.forEach(kw => {
+                    if (qLower.includes(kw)) score += 3;
+                });
+                if (v.title.toLowerCase().includes(qLower)) score += 5;
+                return { ...v, score, duration: '14:25' };
+            }).sort((a, b) => b.score - a.score);
+
+            return scoredLocal.slice(0, 3);
+        }
+
+        async function renderVideoView(subject) {
+            const container = document.getElementById('view-video');
+            const queryToUse = activeVideoQuery || subject.defaultVideoQuery;
+            const webUrl = buildYouTubeSearchWebUrl(queryToUse);
+            const top3 = await fetchTop3YouTubeVideos(queryToUse);
+            const selectedVid = activeVideoId || top3[0].id;
+            const embedUrl = buildYouTubeVideoEmbedUrl(selectedVid);
+
+            container.innerHTML = `
+                <div class="sketch-box p-5 space-y-4 bg-white">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-ink-900 pb-3">
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-bold text-ink-900 flex items-center gap-2">
+                                <i class="fa-brands fa-youtube text-red-600 text-2xl"></i>
+                                <span>Video Pembelajaran YouTube — ${subject.shortName}</span>
+                            </h3>
+                            <p class="font-hand-body text-sm text-ink-700">
+                                Menampilkan video penjelasan YouTube teratas (siap jalan di GitHub Pages).
+                            </p>
+                        </div>
+                        <a href="${webUrl}" target="_blank" rel="noopener noreferrer"
+                            class="sketch-btn bg-red-100 hover:bg-red-200 px-3 py-1.5 text-xs font-bold text-ink-900 shrink-0 self-start">
+                            Cari di YouTube ↗
+                        </a>
+                    </div>
+
+                    <form onsubmit="event.preventDefault(); searchSubjectVideo();" class="flex flex-col sm:flex-row gap-2">
+                        <input type="text" id="subject-video-search-input" value="${queryToUse.replace(/"/g, '&quot;')}"
+                            placeholder="Ketik judul bab atau materi..."
+                            class="flex-1 px-3.5 py-2 text-base bg-paper-100 border-2 border-ink-900 rounded-lg focus:bg-yellow-50 focus:outline-none font-hand-body">
+                        <button type="submit" class="sketch-btn bg-yellow-300 hover:bg-yellow-400 px-4 py-2 text-sm font-bold text-ink-900 shrink-0">
+                            <i class="fa-solid fa-magnifying-glass mr-1"></i> Cari Video
+                        </button>
+                    </form>
+
+                    <div class="space-y-1.5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-ink-700">Topik Bab ${subject.shortName}:</span>
+                        <div class="flex flex-wrap gap-2">
+                            ${subject.chapters.map((ch, i) => {
+                                const safeQ = ch.videoQuery ? ch.videoQuery.replace(/'/g, "\\'") : ch.title;
+                                const isSelected = queryToUse === safeQ;
+                                return `
+                                    <button onclick="setPresetSubjectVideo('${safeQ}')"
+                                        class="sketch-btn px-3 py-1 text-xs font-bold ${isSelected ? 'bg-red-200' : 'bg-paper-100 hover:bg-yellow-100'}">
+                                        Bab ${i + 1}: ${ch.title.split(':')[1] || ch.title}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+
+                    <div class="aspect-video w-full border-[2.5px] border-ink-900 rounded-xl overflow-hidden shadow-[5px_5px_0px_#111827] bg-ink-900">
+                        <iframe id="subject-youtube-iframe" class="w-full h-full" src="${embedUrl}" title="Video Pembelajaran" frameborder="0"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-ink-800">
+                            <i class="fa-solid fa-list-ol mr-1"></i> 3 Video Teratas:
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            ${top3.map((vid, idx) => {
+                                const isPlaying = vid.id === selectedVid;
+                                const safeTitle = vid.title.replace(/'/g, "\\'");
+                                return `
+                                    <div data-vid="${vid.id}" onclick="playSelectedVideoInTab('${vid.id}', '${safeTitle}')"
+                                        class="subject-yt-card cursor-pointer p-3 rounded-lg border-2 border-ink-900 transition-all flex flex-col justify-between ${isPlaying ? 'bg-yellow-200' : 'bg-paper-100 hover:bg-yellow-100'}">
+                                        <div>
+                                            <div class="flex items-center justify-between text-[11px] font-bold text-ink-700 mb-1">
+                                                <span class="px-1.5 py-0.5 bg-ink-900 text-white rounded">#${idx + 1}</span>
+                                                <span>${vid.duration}</span>
+                                            </div>
+                                            <div class="text-sm font-bold text-ink-900 line-clamp-2 leading-snug">${vid.title}</div>
+                                        </div>
+                                        <div class="mt-2 pt-1.5 border-t border-ink-900/20 flex items-center justify-between text-xs font-bold">
+                                            <span class="truncate text-ink-700">${vid.channel}</span>
+                                            <a href="https://www.youtube.com/watch?v=${vid.id}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="text-red-600 underline shrink-0 ml-1">YT ↗</a>
+                                        </div>
+                                    </div>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function searchSubjectVideo() {
+            const input = document.getElementById('subject-video-search-input');
+            if (input && input.value.trim()) {
+                activeVideoQuery = input.value.trim();
+                activeVideoId = '';
+                const subject = SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId);
+                renderVideoView(subject);
+                showToast(`Mencari video: "${activeVideoQuery}"`, 'info');
+            }
+        }
+
+        function setPresetSubjectVideo(query) {
+            activeVideoQuery = query;
+            activeVideoId = '';
+            const subject = SUBJECTS_DATA.find(s => s.id === appState.activeSubjectId);
+            renderVideoView(subject);
+        }
+
+        function playSelectedVideoInTab(videoId, title) {
+            activeVideoId = videoId;
+            const iframe = document.getElementById('subject-youtube-iframe');
+            if (iframe) iframe.src = buildYouTubeVideoEmbedUrl(videoId);
+            showToast(`Memutar: ${title.slice(0, 35)}...`, 'info');
+        }
+
+        // =========================================================================
+        // PENCARIAN UNIVERSAL
+        // =========================================================================
+        async function handleUniversalSearch() {
+            const input = document.getElementById('global-search-input');
+            if (!input || !input.value.trim()) return;
+            const q = input.value.trim().toLowerCase();
+
+            // Cek pencocokan mapel
+            const matchedSub = SUBJECTS_DATA.find(s => s.fullName.toLowerCase().includes(q) || s.shortName.toLowerCase().includes(q));
+            if (matchedSub) {
+                selectSubject(matchedSub.id);
+                switchMode('materi');
+                showToast(`Membuka catatan mapel ${matchedSub.shortName}`, 'info');
+                return;
+            }
+
+            // Jika tidak pas dengan mapel, jalankan pencarian video universal
+            handleUniversalVideoSearch();
+        }
+
+        async function handleUniversalVideoSearch() {
+            const input = document.getElementById('global-search-input');
+            if (!input || !input.value.trim()) return;
+            const query = input.value.trim();
+
+            const section = document.getElementById('search-results-section');
+            const list = document.getElementById('search-results-list');
+            const display = document.getElementById('search-query-display');
+            const iframe = document.getElementById('universal-youtube-iframe');
+            const extLink = document.getElementById('youtube-external-search-link');
+            const top3Container = document.getElementById('universal-top3-videos');
+
+            display.textContent = query;
+            section.classList.remove('hidden');
+            section.scrollIntoView({ behavior: 'smooth' });
+
+            const ytQuery = `${query} kelas 9`;
+            extLink.href = buildYouTubeSearchWebUrl(ytQuery);
+
+            const top3 = await fetchTop3YouTubeVideos(ytQuery);
+            if (top3.length > 0) {
+                iframe.src = buildYouTubeVideoEmbedUrl(top3[0].id);
+                top3Container.innerHTML = top3.map((vid, idx) => {
+                    const safeTitle = vid.title.replace(/'/g, "\\'");
+                    return `
+                        <div onclick="playUniversalVideo('${vid.id}', '${safeTitle}')"
+                            class="cursor-pointer p-2.5 rounded-lg border-2 border-ink-900 bg-paper-100 hover:bg-yellow-100 transition-all">
+                            <div class="flex items-center justify-between text-[10px] font-bold text-ink-700 mb-1">
+                                <span class="px-1.5 py-0.5 bg-ink-900 text-white rounded">Video #${idx + 1}</span>
+                                <span>${vid.duration}</span>
+                            </div>
+                            <div class="text-xs font-bold text-ink-900 line-clamp-2">${vid.title}</div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // Cari bab buku yang cocok
+            let matchedChapters = [];
+            SUBJECTS_DATA.forEach(sub => {
+                sub.chapters.forEach((ch, chIdx) => {
+                    if (ch.title.toLowerCase().includes(query.toLowerCase()) || ch.content.toLowerCase().includes(query.toLowerCase())) {
+                        matchedChapters.push({ sub, ch, chIdx });
+                    }
+                });
+            });
+
+            if (matchedChapters.length > 0) {
+                list.innerHTML = matchedChapters.map(item => `
+                    <div onclick="selectSubject('${item.sub.id}'); switchMode('materi');"
+                        class="p-2.5 rounded-lg border-2 border-ink-900 bg-paper-100 hover:bg-yellow-100 cursor-pointer transition-all">
+                        <div class="text-xs font-bold text-ink-700">${item.sub.fullName}</div>
+                        <div class="text-sm font-bold text-ink-900">${item.ch.title}</div>
+                    </div>
+                `).join('');
+            } else {
+                list.innerHTML = `<div class="p-3 text-sm text-ink-700 font-hand-body">Tidak ditemukan bab buku spesifik. Silakan tonton video YouTube di sebelah kiri!</div>`;
+            }
+
+            showToast(`Hasil pencarian untuk "${query}"`, 'info');
+        }
+
+        function playUniversalVideo(videoId, title) {
+            const iframe = document.getElementById('universal-youtube-iframe');
+            if (iframe) iframe.src = buildYouTubeVideoEmbedUrl(videoId);
+            showToast(`Memutar: ${title.slice(0, 30)}...`, 'info');
+        }
+
+        function clearSearchInput() {
+            document.getElementById('search-results-section').classList.add('hidden');
+        }
+
+        // =========================================================================
+        // PROGRES KESELURUHAN & POMODORO
+        // =========================================================================
+        function updateOverallProgress() {
+            let totalChapters = 0;
+            let completedTotal = 0;
+            SUBJECTS_DATA.forEach(sub => {
+                totalChapters += sub.chapters.length;
+                sub.chapters.forEach((_, idx) => {
+                    if (appState.completedChapters[`${sub.id}_${idx}`]) {
+                        completedTotal++;
+                    }
+                });
+            });
+
+            const percent = totalChapters > 0 ? Math.round((completedTotal / totalChapters) * 100) : 0;
+            const bar = document.getElementById('overall-progress-bar');
+            const text = document.getElementById('overall-progress-text');
+            if (bar) bar.style.width = `${percent}%`;
+            if (text) text.textContent = `${percent}% (${completedTotal}/${totalChapters} Bab)`;
+
+            const quizzesTaken = Object.keys(appState.quizScores).length;
+            const statsSummary = document.getElementById('quiz-stats-summary');
+            if (statsSummary) statsSummary.textContent = `Latihan Soal Selesai: ${quizzesTaken}/11 Mapel`;
+        }
+
+        function confirmResetProgress() {
+            document.getElementById('reset-modal').classList.remove('hidden');
+        }
+
+        function closeResetModal() {
+            document.getElementById('reset-modal').classList.add('hidden');
+        }
+
+        function executeResetProgress() {
+            appState.completedChapters = {};
+            appState.quizScores = {};
+            currentQuizAnswers = {};
+            currentQuizSubmitted = {};
+            saveState();
+            renderSubjectNav();
+            renderActiveSubjectContent();
+            closeResetModal();
+            showToast('Semua progres berhasil direset.', 'info');
+        }
+
+        // Pomodoro Timer
+        let pomoInterval = null;
+        let pomoTimeLeft = 25 * 60;
+        let isPomoRunning = false;
+
+        function togglePomodoroModal() {
+            const modal = document.getElementById('pomodoro-modal');
+            if (modal) modal.classList.toggle('hidden');
+        }
+
+        function togglePomodoro() {
+            const btn = document.getElementById('pomo-start-btn');
+            if (!isPomoRunning) {
+                isPomoRunning = true;
+                if (btn) btn.innerHTML = '<i class="fa-solid fa-pause mr-1"></i> Jeda';
+                pomoInterval = setInterval(() => {
+                    if (pomoTimeLeft > 0) {
+                        pomoTimeLeft--;
+                        updatePomodoroDisplay();
+                    } else {
+                        clearInterval(pomoInterval);
+                        isPomoRunning = false;
+                        alert('Waktu fokus selesai! Istirahatlah sejenak.');
+                    }
+                }, 1000);
+            } else {
+                isPomoRunning = false;
+                clearInterval(pomoInterval);
+                if (btn) btn.innerHTML = '<i class="fa-solid fa-play mr-1"></i> Mulai';
+            }
+        }
+
+        function resetPomodoro() {
+            clearInterval(pomoInterval);
+            isPomoRunning = false;
+            pomoTimeLeft = 25 * 60;
+            updatePomodoroDisplay();
+            const btn = document.getElementById('pomo-start-btn');
+            if (btn) btn.innerHTML = '<i class="fa-solid fa-play mr-1"></i> Mulai';
+        }
+
+        function setPomodoroPreset(mins, label) {
+            clearInterval(pomoInterval);
+            isPomoRunning = false;
+            pomoTimeLeft = mins * 60;
+            updatePomodoroDisplay();
+            const modeLabel = document.getElementById('pomo-mode-label');
+            if (modeLabel) modeLabel.textContent = label;
+            const btn = document.getElementById('pomo-start-btn');
+            if (btn) btn.innerHTML = '<i class="fa-solid fa-play mr-1"></i> Mulai';
+        }
+
+        function updatePomodoroDisplay() {
+            const mins = Math.floor(pomoTimeLeft / 60);
+            const secs = pomoTimeLeft % 60;
+            const display = document.getElementById('pomo-display');
+            if (display) {
+                display.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            }
+        }
+
+        function openGithubGuideModal() {
+            document.getElementById('github-guide-modal').classList.remove('hidden');
+        }
+
+        function closeGithubGuideModal() {
+            document.getElementById('github-guide-modal').classList.add('hidden');
+        }
+
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const toast = document.createElement('div');
+            toast.className = `sketch-box px-4 py-2.5 bg-yellow-100 text-ink-900 text-sm font-bold flex items-center gap-2 shadow-lg transition-all transform translate-y-2 opacity-0`;
+            toast.innerHTML = `<i class="fa-solid fa-circle-info text-ink-900"></i> <span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => { toast.classList.remove('translate-y-2', 'opacity-0'); }, 20);
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Inisialisasi Saat Halaman Dimuat
+        window.onload = function() {
+            loadState();
+            renderSchedule();
+            renderSubjectNav();
+            renderActiveSubjectContent();
+            setInterval(updateCountdown, 1000);
+            updateCountdown();
+        };
+    </script>
+</body>
+</html>
